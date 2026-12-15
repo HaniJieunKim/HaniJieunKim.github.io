@@ -14,7 +14,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&display=swap">
-    <link rel="stylesheet" href="stylesheet.css?v=8">
+    <link rel="stylesheet" href="stylesheet.css?v=9">
     <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
   </head>
   <body>
@@ -24,22 +24,39 @@
     <main class="container">
       <section class="card">
         <h2>Research</h2>
-        <p class="section-lead">My work is about cell identity and how cells change state. I develop statistical and machine-learning methods for single-cell and multi-omic data, and apply them with experimental collaborators.</p>
+        <p class="section-lead">I started out asking what defines a cell’s identity. That question now runs through a broader programme: mapping how immune cells organise inside breast tumours, teaching AI models to read that biology from routine pathology, and turning what we find into tests that can reach patients. Underneath it all are statistical and machine-learning methods built to be rigorous and benchmarked.</p>
         <div class="themes">
           <div class="theme">
-            <h3>Cell identity</h3>
-            <p>Defining what makes a cell type distinct, beyond differences in mean expression, for example by ranking genes on differential stability with <a href="#software">Cepo</a>.</p>
+            <h3>Immune ecosystems of breast cancer</h3>
+            <p>As Computational Lead of the Breast Cancer Atlas Research Consortium, I map the immune landscape of early breast cancer across hundreds of tumours profiled at single-cell resolution, to define immune phenotypes that could guide treatment.</p>
+            <p class="theme-links">With <a href="https://www.garvan.org.au/research/labs/tumour-progression">Swarbrick Lab</a> · funded by NBCF, Cancer Institute NSW and US DoD CDMRP</p>
           </div>
           <div class="theme">
-            <h3>Multi-omic and spatial integration</h3>
-            <p>Methods and benchmarks for combining measurements across modalities and tissue space: CITE-seq, phosphoproteomics, multimodal integration and spatially variable genes.</p>
+            <h3>AI that reads pathology</h3>
+            <p>Foundation models that infer the immune landscape from routine histology, trained against matched single-cell and spatial measurements from the same tumours, so the slides every patient already has can reveal what sequencing would.</p>
           </div>
           <div class="theme">
-            <h3>Fidelity of stem-cell-derived models</h3>
-            <p>Reference atlases that test how faithfully organoids and blastoids reproduce the tissues and embryos they are meant to mimic.</p>
+            <h3>Spatial biology of immune niches</h3>
+            <p>Spatial transcriptomics and multiplexed imaging to understand how immune structures, such as tertiary lymphoid structures and their high endothelial venules, assemble and mature inside tumours.</p>
+            <p class="theme-links">Key work: <a href="https://doi.org/10.1186/s13059-023-03145-y">SVG benchmark</a> (Genome Biology 2024)</p>
+          </div>
+          <div class="theme">
+            <h3>From tissue to the clinic</h3>
+            <p>Carrying tissue-level discoveries towards non-invasive tests, such as circulating protein signatures, building on a pan-organ transcriptomic hallmark of transplant dysfunction that became a blood test.</p>
+            <p class="theme-links">Key work: <a href="https://doi.org/10.1038/s41591-024-03030-6">allograft atlas</a> (Nature Medicine 2024)</p>
+          </div>
+          <div class="theme">
+            <h3>Methods you can trust</h3>
+            <p>Statistical and machine-learning methods for single-cell, multimodal and spatial data, and the benchmarks the field uses to choose between them. Defining cell identity through differential stability is where this began.</p>
+            <p class="theme-links">Key work: <a href="https://doi.org/10.1038/s43588-021-00172-2">Cepo</a> · <a href="https://doi.org/10.1038/s41592-025-02856-3">scMultiBench</a> · <a href="#software">CiteFuse, PhosR</a></p>
+          </div>
+          <div class="theme">
+            <h3>Stem-cell models and development</h3>
+            <p>Reference atlases that test how faithfully organoids and blastoids reproduce human tissues and embryos, and maps of the lineage decisions made in early development.</p>
+            <p class="theme-links">Key work: <a href="https://doi.org/10.1016/j.cels.2026.101738">blastoids</a> · <a href="https://doi.org/10.1016/j.stemcr.2022.12.002">retinal organoids</a> · <a href="https://doi.org/10.1016/j.devcel.2025.02.015">mesendoderm</a></p>
           </div>
         </div>
-        <!-- Add or edit research themes above. Copy a <div class="theme"> block for a new one. -->
+        <!-- Add or edit research themes above. Copy a <div class="theme"> block for a new one; colours cycle automatically. -->
       </section>
 
       <section class="card" id="selected-publications">

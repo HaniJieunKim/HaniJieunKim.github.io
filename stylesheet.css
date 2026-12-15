@@ -574,6 +574,21 @@ html.night .theme-toggle-sun {
   margin: 8px 0 0;
 }
 
+.theme {
+  display: flex;
+  flex-direction: column;
+}
+
+/* "Key work" line, pinned to the bottom of each tile */
+.theme p.theme-links {
+  margin-top: auto;
+  padding-top: 14px;
+  font-family: var(--mono);
+  font-size: 12px;
+  line-height: 1.5;
+  color: var(--muted);
+}
+
 /* Selected publications (a carousel on phones, see js/carousel.js) */
 .papers-carousel-container {
   position: relative;

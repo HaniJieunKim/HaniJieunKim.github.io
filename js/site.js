@@ -1,12 +1,13 @@
 // Shared header, nav and footer for every page.
 // To add a tab: create the page (copy any existing one) and add one line to NAV below.
+// The third value is the tab's colour, one of: coral, amber, green, teal, blue, violet, pink.
 var NAV = [
-  ['index.html', 'Home'],
-  ['research.html', 'Research'],
-  ['people.html', 'People'],
-  ['publications.html', 'Publications'],
-  ['news.html', 'News'],
-  ['contact.html', 'Contact']
+  ['index.html', 'Home', 'coral'],
+  ['research.html', 'Research', 'blue'],
+  ['people.html', 'People', 'green'],
+  ['publications.html', 'Publications', 'violet'],
+  ['news.html', 'News', 'amber'],
+  ['contact.html', 'Contact', 'pink']
 ];
 
 var FOOTER = 'Website template from <a href="https://jonbarron.info/">Jon Barron</a>, ' +
@@ -19,8 +20,13 @@ var FOOTER = 'Website template from <a href="https://jonbarron.info/">Jon Barron
   if (header) {
     var here = window.location.pathname.split('/').pop() || 'index.html';
     var links = NAV.map(function (item) {
-      var current = item[0] === here ? ' aria-current="page"' : '';
-      return '<a href="' + item[0] + '"' + current + '>' + item[1] + '</a>';
+      var current = '';
+      if (item[0] === here) {
+        current = ' aria-current="page"';
+        // The current tab's colour tints headings, links and highlights across the page
+        document.documentElement.style.setProperty('--page', 'var(--c-' + item[2] + ')');
+      }
+      return '<a href="' + item[0] + '"' + current + ' style="--dot: var(--c-' + item[2] + ')">' + item[1] + '</a>';
     }).join('');
     header.innerHTML =
       '<a class="site-title" href="index.html">Hani Jieun Kim</a>' +

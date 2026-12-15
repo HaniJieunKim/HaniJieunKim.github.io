@@ -16,15 +16,17 @@ Six tabs, each a plain HTML page sharing one stylesheet and the scripts in `js/`
 | Contact | `contact.html` | Email, address, links |
 
 - `js/site.js` builds the header, nav and footer on every page. The tab list is the `NAV` array at its top.
-- `js/theme.js` sets day/night mode before the page paints; `js/background.js` draws the background;
-  `js/carousel.js` runs the selected-publications carousel on phones.
+- Each tab has a colour, the third value in its `NAV` line; it tints that page's headings, links and highlights.
+- `js/theme.js` sets day/night mode before the page paints; `js/embedding.js` draws the cell clusters around
+  the photo on the home page; `js/carousel.js` runs the selected-publications carousel on phones.
+- Colours live at the top of `stylesheet.css`: neutrals plus seven "cluster" colours (`--c-coral` … `--c-pink`).
 - `stylesheet.css` holds all styling. Pages contain no inline styles or layout tables.
 
 ## Adding a tab
 
 1. Copy a short page such as `contact.html` to e.g. `teaching.html`, then change its `<title>`,
    description and the content inside `<main>`.
-2. Add one line to `NAV` in `js/site.js`, e.g. `['teaching.html', 'Teaching'],`.
+2. Add one line to `NAV` in `js/site.js`, e.g. `['teaching.html', 'Teaching', 'teal'],`.
 
 ## Keeping it up to date
 

@@ -51,7 +51,7 @@
   // ---- Chart 1: citations per year (columns)
   (function () {
     var box = holder.querySelector('#chart-citations');
-    var W = 460, H = 260, L = 44, R = 12, T = 18, B = 30;
+    var W = 460, H = 190, L = 40, R = 10, T = 16, B = 24;
     var svg = el('svg', { viewBox: '0 0 ' + W + ' ' + H, role: 'img',
       'aria-label': 'Citations per year from ' + startYear + ' to ' + data.asOf.year + ', rising to ' + years[years.length - 1].n });
     box.appendChild(svg);
@@ -69,7 +69,7 @@
       el('path', { class: 'bar' + (d.partial ? ' partial' : ''),
         d: 'M' + x0 + ',' + y1 + 'V' + (y0 + r) + 'Q' + x0 + ',' + y0 + ' ' + (x0 + r) + ',' + y0 +
            'H' + (x0 + bw - r) + 'Q' + (x0 + bw) + ',' + y0 + ' ' + (x0 + bw) + ',' + (y0 + r) + 'V' + y1 + 'Z' }, svg);
-      el('text', { x: cx, y: H - 10, class: 'tick', 'text-anchor': 'middle' }, svg).textContent = "'" + String(d.year).slice(2);
+      el('text', { x: cx, y: H - 6, class: 'tick', 'text-anchor': 'middle' }, svg).textContent = "'" + String(d.year).slice(2);
       if (i === years.length - 1) {
         el('text', { x: cx, y: y0 - 6, class: 'value', 'text-anchor': 'middle' }, svg).textContent = fmt(d.n);
       }
@@ -85,8 +85,8 @@
   // ---- Chart 2: h-index against career length, with Hirsch's benchmark lines
   (function () {
     var box = holder.querySelector('#chart-hindex');
-    var W = 460, H = 260, L = 36, R = 96, T = 18, B = 36;
-    var xmax = 12, ymax = 30;
+    var W = 460, H = 190, L = 32, R = 96, T = 14, B = 32;
+    var xmax = Math.max(12, Math.ceil((careerYears + 2) / 4) * 4), ymax = 40;
     var svg = el('svg', { viewBox: '0 0 ' + W + ' ' + H, role: 'img',
       'aria-label': 'h-index ' + data.hSinceStart + ' after ' + careerYears + ' years, an m-quotient of ' + m.toFixed(1) + ', compared with Hirsch benchmark lines for m equal to 1, 2 and 3' });
     box.appendChild(svg);
@@ -96,8 +96,8 @@
       el('line', { x1: L, x2: W - R, y1: y(g), y2: y(g), class: 'grid' }, svg);
       el('text', { x: L - 8, y: y(g) + 4, class: 'tick', 'text-anchor': 'end' }, svg).textContent = g;
     }
-    for (var t = 0; t <= xmax; t += 2) {
-      el('text', { x: x(t), y: H - 18, class: 'tick', 'text-anchor': 'middle' }, svg).textContent = t;
+    for (var t = 0; t <= xmax; t += (xmax > 12 ? 4 : 2)) {
+      el('text', { x: x(t), y: H - 16, class: 'tick', 'text-anchor': 'middle' }, svg).textContent = t;
     }
     el('text', { x: (L + W - R) / 2, y: H - 2, class: 'axis-title', 'text-anchor': 'middle' }, svg).textContent = 'Years since first paper';
     el('line', { x1: L, x2: W - R, y1: y(0), y2: y(0), class: 'axis' }, svg);
@@ -138,7 +138,7 @@
     if (!box || !papers.length) return;
     box.innerHTML = '';
     // Size the viewBox to the real width so text stays 11px on phones too
-    var W = Math.max(300, Math.round(box.clientWidth || 900)), H = 250, L = 40, R = 10, T = 22, B = 30;
+    var W = Math.max(300, Math.round(box.clientWidth || 900)), H = 170, L = 36, R = 8, T = 20, B = 30;
     var svg = el('svg', { viewBox: '0 0 ' + W + ' ' + H, role: 'img',
       'aria-label': papers.length + ' papers since ' + startYear + ' sorted by citations; the first ' + hCore + ' each have at least ' + hCore + ' citations, giving an h-index of ' + hCore });
     box.appendChild(svg);

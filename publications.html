@@ -14,7 +14,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&display=swap">
-    <link rel="stylesheet" href="stylesheet.css?v=14">
+    <link rel="stylesheet" href="stylesheet.css?v=15">
     <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
   </head>
   <body>
@@ -254,11 +254,11 @@
       </section>
       <section class="card" id="metrics">
         <h2>Citation metrics</h2>
-        <p class="section-lead">From my <a href="https://scholar.google.com/citations?user=dVDoGfgAAAAJ&hl=en">Google Scholar profile</a>, read 15 December 2026. Career stage is counted from my first computational paper, scReClassify (2019).</p>
+        <p class="section-lead">From my <a href="https://scholar.google.com/citations?user=dVDoGfgAAAAJ&hl=en">Google Scholar profile</a>, read 15 December 2026. Career stage is counted from my first paper, published during my MSc in 2013.</p>
         <div class="metric-tiles"></div>
         <div class="chart-grid">
           <figure class="chart">
-            <figcaption><span class="chart-title">Citations per year</span><span class="chart-sub">since 2019; 2026 is the year to date</span></figcaption>
+            <figcaption><span class="chart-title">Citations per year</span><span class="chart-sub">since 2013; 2026 is the year to date</span></figcaption>
             <div id="chart-citations"></div>
           </figure>
           <figure class="chart">
@@ -266,11 +266,11 @@
             <div id="chart-hindex"></div>
           </figure>
           <figure class="chart wide">
-            <figcaption><span class="chart-title">Where the h-index comes from</span><span class="chart-sub">one bar per paper since 2019, most cited first; h is the last rank with at least that many citations</span></figcaption>
+            <figcaption><span class="chart-title">Where the h-index comes from</span><span class="chart-sub">one bar per paper, most cited first; h is the last rank with at least that many citations</span></figcaption>
             <div id="chart-papers"></div>
           </figure>
         </div>
-        <p class="metrics-note">The m-quotient divides the h-index by years since first paper, so researchers at different career stages can be compared. Hirsch (2005, <a href="https://doi.org/10.1073/pnas.0507655102">PNAS</a>) suggested m ≈ 1 marks a successful scientist, m ≈ 2 an outstanding one and m ≈ 3 a truly unique one. His benchmarks came from physics, and citation rates differ between fields, so treat them as a rough guide. Here h counts only papers since 2019 (16); my overall Scholar h-index, which includes earlier MSc work, is 19.</p>
+        <p class="metrics-note">The m-quotient divides the h-index by years since first paper, so researchers at different career stages can be compared. Hirsch (2005, <a href="https://doi.org/10.1073/pnas.0507655102">PNAS</a>) suggested m ≈ 1 marks a successful scientist, m ≈ 2 an outstanding one and m ≈ 3 a truly unique one. His benchmarks came from physics, and citation rates differ between fields, so treat them as a rough guide. Here h is my full Scholar h-index (19), counted over all papers since my first in 2013.</p>
         <details class="metrics-table">
           <summary>Show as a table</summary>
           <table id="metrics-table">
@@ -282,15 +282,15 @@
             <tbody></tbody>
           </table>
         </details>
-        <!-- To update: edit the numbers below from Google Scholar. hSinceStart = h-index counting only papers from careerStart onwards. papers = every Scholar entry since careerStart with at least one citation. -->
+        <!-- To update: edit the numbers below from Google Scholar. hSinceStart = h-index counting only papers from careerStart onwards. papers = every Scholar entry with at least one citation. -->
         <script id="metrics-data" type="application/json">
 {
   "asOf": { "year": 2026, "label": "15 Dec 2026" },
-  "careerStart": { "year": 2019, "label": "scReClassify (2019)" },
+  "careerStart": { "year": 2013, "label": "my first paper (2013)" },
   "citations": 1461, "citationsSince2021": 1368,
   "h": 19, "hSince2021": 18,
   "i10": 25, "i10Since2021": 24,
-  "hSinceStart": 16,
+  "hSinceStart": 19,
   "citationsPerYear": [
     { "year": 2013, "n": 6 }, { "year": 2014, "n": 9 }, { "year": 2015, "n": 8 }, { "year": 2016, "n": 7 },
     { "year": 2017, "n": 5 }, { "year": 2018, "n": 6 }, { "year": 2019, "n": 12 }, { "year": 2020, "n": 37 },
@@ -312,6 +312,9 @@
     { "t": "PhosR protocol", "y": 2021, "n": 34 },
     { "t": "Fetal and mature retinal cell identity", "y": 2023, "n": 33 },
     { "t": "scReClassify", "y": 2019, "n": 31 },
+    { "t": "Sec62 membrane insertion (MSc)", "y": 2013, "n": 67 },
+    { "t": "Sec62–Sec63 translocon (MSc)", "y": 2014, "n": 49 },
+    { "t": "Signal sequence profiling (MSc)", "y": 2018, "n": 23 },
     { "t": "Pluripotency network dynamics", "y": 2020, "n": 23 },
     { "t": "Signalling heterogeneity", "y": 2021, "n": 19 },
     { "t": "scClassify (bioRxiv)", "y": 2019, "n": 16 },

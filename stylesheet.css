@@ -555,6 +555,10 @@ html.night .theme-toggle-sun {
   max-width: 560px;
 }
 
+.news-photo.pair img {
+  aspect-ratio: 4 / 5;
+}
+
 .news-photo.pair figcaption {
   grid-column: 1 / -1;
   margin-top: 0;

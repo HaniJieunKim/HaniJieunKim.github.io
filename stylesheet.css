@@ -980,23 +980,13 @@ html.night .theme-toggle-sun {
   width: fit-content;
 }
 
-/* First author: solid; co-first: tinted; corresponding adds a ring; major contribution: outline */
-.pub-role.first {
-  background: var(--page);
-  color: #fff;
-}
-
-html.night .pub-role.first {
-  color: #161513;
-}
-
-.pub-role.cofirst {
+/* First, co-first and corresponding roles share one style; only the label differs */
+.pub-role.first,
+.pub-role.cofirst,
+.pub-role.corr {
   background: color-mix(in srgb, var(--page) 16%, transparent);
   color: var(--heading);
-}
-
-.pub-role.corr {
-  box-shadow: inset 0 0 0 1.5px var(--page);
+  box-shadow: none;
 }
 
 .pub-role.major {

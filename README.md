@@ -31,6 +31,8 @@ Six tabs, each a plain HTML page sharing one stylesheet and the scripts in `js/`
 ## Keeping it up to date
 
 - **News:** copy an `<li class="news-item">` block in `news.html`; the four newest also go in `index.html`.
+  To add a photo to a post, put it in `images/news/` and add a `<figure class="news-photo">` after the
+  `news-content` span (a commented example is in the first item). Use `class="news-photo pair"` for two photos.
 - **Selected publications:** copy an `<article class="paper-item">` block in `research.html`. Thumbnails live in `images/`.
 - **Full publication list:** add a `<li class="pub-entry">` block to `publications.html`.
 - **People:** copy an `<li class="person">` block in `people.html`; photos can go in `images/people/`.

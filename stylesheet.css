@@ -476,6 +476,42 @@ html.night .theme-toggle-sun {
   padding-top: 1px;
 }
 
+/* Optional photo on a news item: add a <figure class="news-photo"> after the news-content span */
+.news-photo {
+  grid-column: 2;
+  margin: 6px 0 4px;
+  max-width: 440px;
+}
+
+.news-photo img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 3 / 2;
+  object-fit: cover;
+  border-radius: 12px;
+  box-shadow: 0 0 0 1px var(--rule), 0 0 0 5px color-mix(in srgb, var(--c) 18%, transparent);
+}
+
+.news-photo figcaption {
+  margin-top: 8px;
+  font-family: var(--mono);
+  font-size: 12px;
+  color: var(--muted);
+}
+
+/* Two photos side by side */
+.news-photo.pair {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  max-width: 560px;
+}
+
+.news-photo.pair figcaption {
+  grid-column: 1 / -1;
+  margin-top: 0;
+}
+
 /* Lists of entries: teaching, awards */
 .entry-list {
   list-style: none;
@@ -949,6 +985,11 @@ html.night .theme-toggle-sun {
   .news-item {
     grid-template-columns: 1fr;
     gap: 2px;
+  }
+
+  .news-photo {
+    grid-column: 1;
+    margin-top: 10px;
   }
 
   .themes,

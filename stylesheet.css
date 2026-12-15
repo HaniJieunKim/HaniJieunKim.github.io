@@ -1042,6 +1042,150 @@ html.night .theme-toggle-sun {
   margin-left: 8px;
 }
 
+/* Citation metrics (Publications page) */
+:root { --chart-mark: #9257d6; --grid: #e8e4dc; }
+html.night { --chart-mark: #a97de8; --grid: #2a2825; }
+
+.metric-tiles {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 14px;
+  margin-top: 26px;
+}
+
+.metric-tile {
+  padding: 16px 18px;
+  border: 1px solid var(--rule);
+  border-radius: 12px;
+  background: var(--surface);
+}
+
+.metric-label {
+  font-size: 13px;
+  color: var(--muted);
+}
+
+.metric-value {
+  margin-top: 2px;
+  font-size: 30px;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: var(--heading);
+}
+
+.metric-sub {
+  font-family: var(--mono);
+  font-size: 11.5px;
+  line-height: 1.45;
+  color: var(--muted);
+}
+
+.chart-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.chart {
+  margin: 0;
+  padding: 16px 16px 8px;
+  border: 1px solid var(--rule);
+  border-radius: 12px;
+  background: var(--surface);
+}
+
+.chart figcaption {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 6px;
+}
+
+.chart-title {
+  font-weight: 700;
+  color: var(--heading);
+}
+
+.chart-sub {
+  font-family: var(--mono);
+  font-size: 11.5px;
+  color: var(--muted);
+}
+
+.chart svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  overflow: visible;
+  font-family: var(--font);
+}
+
+.chart .grid { stroke: var(--grid); stroke-width: 1; }
+.chart .axis { stroke: var(--muted); stroke-width: 1; opacity: 0.6; }
+.chart .tick { fill: var(--muted); font-size: 11px; font-variant-numeric: tabular-nums; }
+.chart .axis-title { fill: var(--muted); font-size: 11px; }
+.chart .value { fill: var(--heading); font-size: 12px; font-weight: 700; }
+.chart .bar { fill: var(--chart-mark); }
+.chart .bar.partial { fill: color-mix(in srgb, var(--chart-mark) 60%, var(--surface)); }
+.chart .ref { stroke: var(--muted); stroke-width: 1.5; stroke-dasharray: 6 4; }
+.chart .ref-label { fill: var(--muted); font-size: 11px; }
+.chart .drop { stroke: var(--chart-mark); stroke-width: 1; opacity: 0.4; }
+.chart .me { fill: var(--chart-mark); }
+.chart .me-ring { fill: var(--surface); }
+.chart .hit { fill: transparent; cursor: default; }
+.chart .hit-line { stroke: transparent; stroke-width: 14; }
+
+.chart-tip {
+  position: fixed;
+  left: 0;
+  top: 0;
+  z-index: 200;
+  pointer-events: none;
+  opacity: 0;
+  padding: 8px 10px;
+  border-radius: 8px;
+  background: var(--heading);
+  color: var(--bg);
+  font-size: 12.5px;
+  line-height: 1.45;
+  transition: opacity 0.1s ease;
+  max-width: 260px;
+}
+
+.chart-tip span { opacity: 0.75; }
+
+.metrics-note {
+  margin: 18px 0 0;
+  max-width: 70ch;
+  font-size: 13.5px;
+  color: var(--muted);
+}
+
+.metrics-table {
+  margin-top: 12px;
+  font-size: 13.5px;
+}
+
+.metrics-table summary {
+  cursor: pointer;
+  font-family: var(--mono);
+  font-size: 12.5px;
+  color: var(--muted);
+}
+
+.metrics-table table {
+  margin-top: 10px;
+  border-collapse: collapse;
+  font-variant-numeric: tabular-nums;
+}
+
+.metrics-table th,
+.metrics-table td {
+  padding: 4px 18px 4px 0;
+  border-bottom: 1px solid var(--rule);
+  text-align: left;
+}
+
 /* Phones and small tablets */
 @media (max-width: 768px) {
   .site-header {
@@ -1100,6 +1244,11 @@ html.night .theme-toggle-sun {
     margin-top: 10px;
   }
 
+  .metric-tiles {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .chart-grid,
   .themes,
   .contact-grid,
   .software-grid,

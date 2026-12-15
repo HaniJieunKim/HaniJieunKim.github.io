@@ -35,6 +35,9 @@ Six tabs, each a plain HTML page sharing one stylesheet and the scripts in `js/`
   `news-content` span (a commented example is in the first item). Use `class="news-photo pair"` for two photos.
 - **Selected publications:** copy an `<article class="paper-item">` block in `research.html`. Thumbnails live in `images/`.
 - **Full publication list:** add a `<li class="pub-entry">` block to `publications.html`.
+- **Citation metrics:** at the bottom of `publications.html`, update the numbers in the
+  `<script id="metrics-data">` block from Google Scholar (citations, h-index, i10, citations per year).
+  `hSinceStart` is the h-index counting only papers from 2019 (scClassify) onwards. The charts redraw from it.
 - **People:** copy an `<li class="person">` block in `people.html`; photos can go in `images/people/`.
 - **CV:** add `files/cv.pdf`, then uncomment the CV link in the social links of `index.html`.
 - **Photo:** replace `images/hani.jpg` (square works best).

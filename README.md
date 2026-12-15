@@ -1,4 +1,4 @@
-# hanijieunkim.github.io
+# HaniKim.github.io
 
 Personal academic website for Hani Jieun Kim. Plain HTML and CSS, no build step.
 

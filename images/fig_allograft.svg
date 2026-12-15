@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300" width="480" height="300" role="img" aria-label="Schematic: heart, lung, liver and kidney transplant samples feeding one transfer-learning model" font-family="Lato, 'Helvetica Neue', Helvetica, Arial, sans-serif">
+<rect width="480" height="300" fill="#ffffff"/>
+<g transform="translate(72 60) scale(0.82)">
+<path d="M-26,-6 C-30,14 -10,34 8,40 C22,30 32,12 28,-8 C24,-24 6,-26 -4,-18 C-14,-26 -24,-20 -26,-6 Z" fill="#e0607e" fill-opacity="0.9" stroke="#e0607e" stroke-width="2" stroke-linejoin="round"/>
+<path d="M0,-18 C0,-31 14,-35 21,-26" fill="none" stroke="#e0607e" stroke-width="5" stroke-linecap="round"/>
+<path d="M-11,-17 C-12,-26 -18,-29 -24,-27" fill="none" stroke="#e0607e" stroke-width="5" stroke-linecap="round"/>
+<path d="M6,-30 L6,-38" fill="none" stroke="#e0607e" stroke-width="5" stroke-linecap="round"/>
+<path d="M13,-31 L15,-38" fill="none" stroke="#e0607e" stroke-width="5" stroke-linecap="round"/>
+</g>
+<text x="72.0" y="118.0" font-size="16.5" fill="#2c3e50" text-anchor="middle" font-weight="400">heart</text>
+<rect x="37.5" y="134" width="9" height="9" rx="1.5" fill="#e0607e" fill-opacity="0.7"/>
+<rect x="49.5" y="134" width="9" height="9" rx="1.5" fill="#e0607e" fill-opacity="0.85"/>
+<rect x="61.5" y="134" width="9" height="9" rx="1.5" fill="#e0607e" fill-opacity="0.7"/>
+<rect x="73.5" y="134" width="9" height="9" rx="1.5" fill="#e0607e" fill-opacity="0.7"/>
+<rect x="85.5" y="134" width="9" height="9" rx="1.5" fill="#e0607e" fill-opacity="0.85"/>
+<rect x="97.5" y="134" width="9" height="9" rx="1.5" fill="#e0607e" fill-opacity="0.85"/>
+<rect x="37.5" y="146" width="9" height="9" rx="1.5" fill="#e0607e" fill-opacity="0.4"/>
+<rect x="49.5" y="146" width="9" height="9" rx="1.5" fill="#e0607e" fill-opacity="0.4"/>
+<rect x="61.5" y="146" width="9" height="9" rx="1.5" fill="#e0607e" fill-opacity="0.85"/>
+<rect x="73.5" y="146" width="9" height="9" rx="1.5" fill="#e0607e" fill-opacity="0.7"/>
+<rect x="85.5" y="146" width="9" height="9" rx="1.5" fill="#e0607e" fill-opacity="1.0"/>
+<rect x="97.5" y="146" width="9" height="9" rx="1.5" fill="#e0607e" fill-opacity="0.85"/>
+<path d="M72,160 C72,192 240,184 240,212" fill="none" stroke="#c9d1dc" stroke-width="1.8"/>
+<g transform="translate(184 60) scale(0.82)">
+<path d="M-6,-20 C-22,-24 -34,0 -32,24 C-31,34 -20,36 -8,30 C-4,20 -4,0 -6,-20 Z M6,-20 C22,-24 34,0 32,24 C31,34 20,36 8,30 C4,20 4,0 6,-20 Z" fill="#2f6fde" fill-opacity="0.9" stroke="#2f6fde" stroke-width="2" stroke-linejoin="round"/>
+<path d="M0,-38 L0,-14" fill="none" stroke="#2f6fde" stroke-width="5" stroke-linecap="round"/>
+<path d="M0,-14 L-7,-6" fill="none" stroke="#2f6fde" stroke-width="5" stroke-linecap="round"/>
+<path d="M0,-14 L7,-6" fill="none" stroke="#2f6fde" stroke-width="5" stroke-linecap="round"/>
+</g>
+<text x="184.0" y="118.0" font-size="16.5" fill="#2c3e50" text-anchor="middle" font-weight="400">lung</text>
+<rect x="149.5" y="134" width="9" height="9" rx="1.5" fill="#2f6fde" fill-opacity="0.4"/>
+<rect x="161.5" y="134" width="9" height="9" rx="1.5" fill="#2f6fde" fill-opacity="0.25"/>
+<rect x="173.5" y="134" width="9" height="9" rx="1.5" fill="#2f6fde" fill-opacity="0.7"/>
+<rect x="185.5" y="134" width="9" height="9" rx="1.5" fill="#2f6fde" fill-opacity="0.55"/>
+<rect x="197.5" y="134" width="9" height="9" rx="1.5" fill="#2f6fde" fill-opacity="0.4"/>
+<rect x="209.5" y="134" width="9" height="9" rx="1.5" fill="#2f6fde" fill-opacity="0.25"/>
+<rect x="149.5" y="146" width="9" height="9" rx="1.5" fill="#2f6fde" fill-opacity="0.85"/>
+<rect x="161.5" y="146" width="9" height="9" rx="1.5" fill="#2f6fde" fill-opacity="1.0"/>
+<rect x="173.5" y="146" width="9" height="9" rx="1.5" fill="#2f6fde" fill-opacity="1.0"/>
+<rect x="185.5" y="146" width="9" height="9" rx="1.5" fill="#2f6fde" fill-opacity="0.25"/>
+<rect x="197.5" y="146" width="9" height="9" rx="1.5" fill="#2f6fde" fill-opacity="0.85"/>
+<rect x="209.5" y="146" width="9" height="9" rx="1.5" fill="#2f6fde" fill-opacity="0.7"/>
+<path d="M184,160 C184,192 240,184 240,212" fill="none" stroke="#c9d1dc" stroke-width="1.8"/>
+<g transform="translate(296 60) scale(0.82)">
+<path d="M-36,-8 C-32,-26 8,-30 32,-20 C42,-15 38,-2 27,6 C12,18 -10,27 -24,22 C-36,16 -40,4 -36,-8 Z" fill="#8a63d2" fill-opacity="0.9" stroke="#8a63d2" stroke-width="2" stroke-linejoin="round"/>
+<path d="M-4,-22 C-2,-6 -6,8 -12,20" fill="none" stroke="#8a63d2" stroke-width="5" stroke-linecap="round"/>
+</g>
+<text x="296.0" y="118.0" font-size="16.5" fill="#2c3e50" text-anchor="middle" font-weight="400">liver</text>
+<rect x="261.5" y="134" width="9" height="9" rx="1.5" fill="#8a63d2" fill-opacity="0.7"/>
+<rect x="273.5" y="134" width="9" height="9" rx="1.5" fill="#8a63d2" fill-opacity="1.0"/>
+<rect x="285.5" y="134" width="9" height="9" rx="1.5" fill="#8a63d2" fill-opacity="1.0"/>
+<rect x="297.5" y="134" width="9" height="9" rx="1.5" fill="#8a63d2" fill-opacity="0.85"/>
+<rect x="309.5" y="134" width="9" height="9" rx="1.5" fill="#8a63d2" fill-opacity="1.0"/>
+<rect x="321.5" y="134" width="9" height="9" rx="1.5" fill="#8a63d2" fill-opacity="0.4"/>
+<rect x="261.5" y="146" width="9" height="9" rx="1.5" fill="#8a63d2" fill-opacity="0.85"/>
+<rect x="273.5" y="146" width="9" height="9" rx="1.5" fill="#8a63d2" fill-opacity="0.25"/>
+<rect x="285.5" y="146" width="9" height="9" rx="1.5" fill="#8a63d2" fill-opacity="0.85"/>
+<rect x="297.5" y="146" width="9" height="9" rx="1.5" fill="#8a63d2" fill-opacity="0.25"/>
+<rect x="309.5" y="146" width="9" height="9" rx="1.5" fill="#8a63d2" fill-opacity="0.25"/>
+<rect x="321.5" y="146" width="9" height="9" rx="1.5" fill="#8a63d2" fill-opacity="0.25"/>
+<path d="M296,160 C296,192 240,184 240,212" fill="none" stroke="#c9d1dc" stroke-width="1.8"/>
+<g transform="translate(408 60) scale(0.82)">
+<path d="M6,-32 C-16,-36 -28,-14 -26,6 C-24,30 -4,40 10,32 C18,26 13,15 7,11 C1,7 1,-6 7,-10 C13,-14 21,-24 6,-32 Z" fill="#3aa68a" fill-opacity="0.9" stroke="#3aa68a" stroke-width="2" stroke-linejoin="round"/>
+<path d="M7,0 C18,6 22,20 20,38" fill="none" stroke="#3aa68a" stroke-width="5" stroke-linecap="round"/>
+</g>
+<text x="408.0" y="118.0" font-size="16.5" fill="#2c3e50" text-anchor="middle" font-weight="400">kidney</text>
+<rect x="373.5" y="134" width="9" height="9" rx="1.5" fill="#3aa68a" fill-opacity="0.4"/>
+<rect x="385.5" y="134" width="9" height="9" rx="1.5" fill="#3aa68a" fill-opacity="0.4"/>
+<rect x="397.5" y="134" width="9" height="9" rx="1.5" fill="#3aa68a" fill-opacity="0.85"/>
+<rect x="409.5" y="134" width="9" height="9" rx="1.5" fill="#3aa68a" fill-opacity="0.25"/>
+<rect x="421.5" y="134" width="9" height="9" rx="1.5" fill="#3aa68a" fill-opacity="0.7"/>
+<rect x="433.5" y="134" width="9" height="9" rx="1.5" fill="#3aa68a" fill-opacity="0.55"/>
+<rect x="373.5" y="146" width="9" height="9" rx="1.5" fill="#3aa68a" fill-opacity="0.7"/>
+<rect x="385.5" y="146" width="9" height="9" rx="1.5" fill="#3aa68a" fill-opacity="0.85"/>
+<rect x="397.5" y="146" width="9" height="9" rx="1.5" fill="#3aa68a" fill-opacity="0.4"/>
+<rect x="409.5" y="146" width="9" height="9" rx="1.5" fill="#3aa68a" fill-opacity="0.85"/>
+<rect x="421.5" y="146" width="9" height="9" rx="1.5" fill="#3aa68a" fill-opacity="0.4"/>
+<rect x="433.5" y="146" width="9" height="9" rx="1.5" fill="#3aa68a" fill-opacity="1.0"/>
+<path d="M408,160 C408,192 240,184 240,212" fill="none" stroke="#c9d1dc" stroke-width="1.8"/>
+<rect x="160" y="212" width="160" height="34" rx="17" fill="#2c3e50"/>
+<text x="240.0" y="234.0" font-size="15.5" fill="#ffffff" text-anchor="middle" font-weight="700">transfer learning</text>
+<line x1="240" y1="248" x2="240" y2="266" stroke="#6b7785" stroke-width="1.6"/><path d="M237.0,259.7 L240,266 L243.0,259.7" fill="none" stroke="#6b7785" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="240.0" y="287.0" font-size="15.5" fill="#6b7785" text-anchor="middle" font-weight="400">allograft dysfunction</text>
+</svg>

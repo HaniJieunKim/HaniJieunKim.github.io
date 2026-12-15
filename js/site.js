@@ -10,8 +10,7 @@ var NAV = [
   ['contact.html', 'Contact', 'pink']
 ];
 
-var FOOTER = 'Website template from <a href="https://jonbarron.info/">Jon Barron</a>, ' +
-  'by way of <a href="https://alejandro-lozano-dev.github.io/alejandro/">Alejandro Lozano</a>’s version. ' +
+var FOOTER = 'Website template from <a href="https://jonbarron.info/">Jon Barron</a>. ' +
   'Last updated December 2026.';
 
 (function () {

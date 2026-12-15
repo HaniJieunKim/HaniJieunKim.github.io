@@ -14,7 +14,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&display=swap">
-    <link rel="stylesheet" href="stylesheet.css?v=15">
+    <link rel="stylesheet" href="stylesheet.css?v=17">
     <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
   </head>
   <body>
@@ -258,7 +258,7 @@
         <div class="metric-tiles"></div>
         <div class="chart-grid">
           <figure class="chart">
-            <figcaption><span class="chart-title">Citations per year</span><span class="chart-sub">since 2013; 2026 is the year to date</span></figcaption>
+            <figcaption><span class="chart-title">Citations per year</span><span class="chart-sub">since 2013, one segment per paper; hover to follow a paper across years</span></figcaption>
             <div id="chart-citations"></div>
           </figure>
           <figure class="chart">
@@ -282,7 +282,7 @@
             <tbody></tbody>
           </table>
         </details>
-        <!-- To update: edit the numbers below from Google Scholar. hSinceStart = h-index counting only papers from careerStart onwards. papers = every Scholar entry with at least one citation. -->
+        <!-- To update: edit the numbers below from Google Scholar. hSinceStart = h-index counting only papers from careerStart onwards. papers = every Scholar entry with at least one citation; c = citations by year, from each paper's Scholar page (the yearly chart stacks these). -->
         <script id="metrics-data" type="application/json">
 {
   "asOf": { "year": 2026, "label": "15 Dec 2026" },
@@ -298,38 +298,38 @@
     { "year": 2025, "n": 319 }, { "year": 2026, "n": 452, "partial": true }
   ],
   "papers": [
-    { "t": "scClassify", "y": 2020, "n": 176 },
-    { "t": "PhosR", "y": 2021, "n": 154 },
-    { "t": "Gene regulatory network review", "y": 2023, "n": 144 },
-    { "t": "CiteFuse", "y": 2020, "n": 136 },
-    { "t": "Spatially variable gene benchmark", "y": 2024, "n": 107 },
-    { "t": "Vascular senescence in the blood–brain barrier", "y": 2023, "n": 97 },
-    { "t": "Brain and retinal organoids", "y": 2022, "n": 66 },
-    { "t": "Multimodal integration benchmark", "y": 2025, "n": 57 },
-    { "t": "Allograft dysfunction atlas", "y": 2024, "n": 55 },
-    { "t": "Cepo", "y": 2021, "n": 40 },
-    { "t": "Tolerogenic dendritic cell signature", "y": 2021, "n": 39 },
-    { "t": "PhosR protocol", "y": 2021, "n": 34 },
-    { "t": "Fetal and mature retinal cell identity", "y": 2023, "n": 33 },
-    { "t": "scReClassify", "y": 2019, "n": 31 },
-    { "t": "Sec62 membrane insertion (MSc)", "y": 2013, "n": 67 },
-    { "t": "Sec62–Sec63 translocon (MSc)", "y": 2014, "n": 49 },
-    { "t": "Signal sequence profiling (MSc)", "y": 2018, "n": 23 },
-    { "t": "Pluripotency network dynamics", "y": 2020, "n": 23 },
-    { "t": "Signalling heterogeneity", "y": 2021, "n": 19 },
-    { "t": "scClassify (bioRxiv)", "y": 2019, "n": 16 },
-    { "t": "Mesendoderm lineage contribution", "y": 2025, "n": 14 },
-    { "t": "Time-resolved phosphoproteome", "y": 2022, "n": 14 },
-    { "t": "bioRxiv preprint 2020.03.02.968388", "y": 2020, "n": 14 },
-    { "t": "Gene regulatory network review (second Scholar entry)", "y": 2023, "n": 10 },
-    { "t": "Stable phosphoproteome", "y": 2022, "n": 10 },
-    { "t": "Pan-cancer spatial profiling", "y": 2025, "n": 9 },
-    { "t": "LSD1", "y": 2022, "n": 7 },
-    { "t": "Cell identity beyond differential expression", "y": 2021, "n": 7 },
-    { "t": "Cotranslational targeting", "y": 2021, "n": 5 },
-    { "t": "Refate (bioRxiv)", "y": 2025, "n": 2 },
-    { "t": "Cortical organoids (bioRxiv)", "y": 2021, "n": 2 },
-    { "t": "Cilium and proteostasis in organoids", "y": 2025, "n": 1 }
+    { "t": "scClassify", "y": 2020, "n": 176, "c": { "2020": 1,"2021": 15,"2022": 24,"2023": 37,"2024": 30,"2025": 31,"2026": 38 } },
+    { "t": "PhosR", "y": 2021, "n": 154, "c": { "2021": 5,"2022": 18,"2023": 27,"2024": 29,"2025": 34,"2026": 41 } },
+    { "t": "Gene regulatory network review", "y": 2023, "n": 144, "c": { "2023": 1,"2024": 30,"2025": 54,"2026": 58 } },
+    { "t": "CiteFuse", "y": 2020, "n": 136, "c": { "2020": 1,"2021": 16,"2022": 23,"2023": 32,"2024": 18,"2025": 21,"2026": 23 } },
+    { "t": "Spatially variable gene benchmark", "y": 2024, "n": 107, "c": { "2023": 3,"2024": 13,"2025": 45,"2026": 46 } },
+    { "t": "Vascular senescence in the blood–brain barrier", "y": 2023, "n": 97, "c": { "2024": 24,"2025": 34,"2026": 39 } },
+    { "t": "Brain and retinal organoids", "y": 2022, "n": 66, "c": { "2022": 5,"2023": 14,"2024": 17,"2025": 14,"2026": 16 } },
+    { "t": "Multimodal integration benchmark", "y": 2025, "n": 57, "c": { "2025": 4,"2026": 52 } },
+    { "t": "Allograft dysfunction atlas", "y": 2024, "n": 55, "c": { "2024": 3,"2025": 17,"2026": 35 } },
+    { "t": "Cepo", "y": 2021, "n": 40, "c": { "2022": 4,"2023": 10,"2024": 10,"2025": 8,"2026": 8 } },
+    { "t": "Tolerogenic dendritic cell signature", "y": 2021, "n": 39, "c": { "2022": 4,"2023": 3,"2024": 10,"2025": 7,"2026": 15 } },
+    { "t": "PhosR protocol", "y": 2021, "n": 34, "c": { "2022": 3,"2023": 5,"2024": 8,"2025": 6,"2026": 12 } },
+    { "t": "Fetal and mature retinal cell identity", "y": 2023, "n": 33, "c": { "2023": 3,"2024": 10,"2025": 7,"2026": 13 } },
+    { "t": "scReClassify", "y": 2019, "n": 31, "c": { "2020": 4,"2021": 3,"2022": 2,"2023": 6,"2024": 6,"2025": 6,"2026": 4 } },
+    { "t": "Sec62 membrane insertion (MSc)", "y": 2013, "n": 67, "c": { "2013": 6,"2014": 9,"2015": 4,"2016": 3,"2017": 4,"2018": 4,"2019": 6,"2020": 10,"2021": 6,"2022": 7,"2023": 1,"2024": 1,"2026": 6 } },
+    { "t": "Sec62–Sec63 translocon (MSc)", "y": 2014, "n": 49, "c": { "2015": 4,"2016": 4,"2017": 1,"2018": 2,"2019": 4,"2020": 6,"2021": 11,"2022": 6,"2023": 5,"2024": 1,"2025": 3,"2026": 2 } },
+    { "t": "Signal sequence profiling (MSc)", "y": 2018, "n": 23, "c": { "2019": 1,"2020": 4,"2021": 5,"2022": 3,"2023": 1,"2024": 1,"2025": 2,"2026": 6 } },
+    { "t": "Pluripotency network dynamics", "y": 2020, "n": 23, "c": { "2020": 2,"2021": 4,"2022": 5,"2023": 5,"2024": 2,"2025": 3,"2026": 2 } },
+    { "t": "Signalling heterogeneity", "y": 2021, "n": 19, "c": { "2021": 4,"2022": 3,"2023": 5,"2024": 7 } },
+    { "t": "scClassify (bioRxiv)", "y": 2019, "n": 16, "c": { "2019": 1,"2020": 8,"2021": 2,"2022": 1,"2025": 2,"2026": 2 } },
+    { "t": "Mesendoderm lineage contribution", "y": 2025, "n": 14, "c": { "2025": 3,"2026": 11 } },
+    { "t": "Time-resolved phosphoproteome", "y": 2022, "n": 14, "c": { "2023": 5,"2024": 3,"2025": 2,"2026": 4 } },
+    { "t": "bioRxiv preprint 2020.03.02.968388", "y": 2020, "n": 14, "c": { "2020": 1,"2021": 3,"2022": 2,"2024": 1,"2025": 4,"2026": 2 } },
+    { "t": "Gene regulatory network review (second Scholar entry)", "y": 2023, "n": 10, "c": { "2024": 1,"2025": 6,"2026": 3 } },
+    { "t": "Stable phosphoproteome", "y": 2022, "n": 10, "c": { "2023": 3,"2024": 1,"2025": 4,"2026": 2 } },
+    { "t": "Pan-cancer spatial profiling", "y": 2025, "n": 9, "c": { "2025": 1,"2026": 8 } },
+    { "t": "LSD1", "y": 2022, "n": 7, "c": { "2023": 2,"2024": 5 } },
+    { "t": "Cell identity beyond differential expression", "y": 2021, "n": 7, "c": { "2023": 4,"2024": 1,"2025": 1,"2026": 1 } },
+    { "t": "Cotranslational targeting", "y": 2021, "n": 5, "c": { "2021": 1,"2022": 1,"2023": 1,"2024": 2 } },
+    { "t": "Refate (bioRxiv)", "y": 2025, "n": 2, "c": { "2026": 2 } },
+    { "t": "Cortical organoids (bioRxiv)", "y": 2021, "n": 2, "c": { "2022": 2 } },
+    { "t": "Cilium and proteostasis in organoids", "y": 2025, "n": 1, "c": { "2026": 1 } }
   ],
   "benchmarks": [
     { "m": 1, "label": "successful" },

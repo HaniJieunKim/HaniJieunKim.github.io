@@ -1130,6 +1130,10 @@ html.night { --chart-mark: #a97de8; --grid: #2a2825; }
 .chart .bar.partial { fill: color-mix(in srgb, var(--chart-mark) 60%, var(--surface)); }
 .chart .ref { stroke: var(--muted); stroke-width: 1.5; stroke-dasharray: 6 4; }
 .chart .ref-label { fill: var(--muted); font-size: 11px; }
+.chart .seg { fill: var(--chart-mark); stroke: var(--surface); stroke-width: 0.6; transition: opacity 0.12s ease; }
+.chart .partial .seg { fill: color-mix(in srgb, var(--chart-mark) 60%, var(--surface)); }
+.chart svg.focusing .seg { opacity: 0.3; }
+.chart svg.focusing .seg.on { opacity: 1; }
 .chart .bar.outside { fill: color-mix(in srgb, var(--chart-mark) 45%, var(--surface)); }
 .chart.wide { grid-column: 1 / -1; }
 .metrics-table table + table { margin-top: 16px; }

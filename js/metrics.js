@@ -63,21 +63,47 @@
       el('text', { x: L - 8, y: y(g) + 4, class: 'tick', 'text-anchor': 'end' }, svg).textContent = fmt(g);
     }
     var band = (W - L - R) / years.length, bw = Math.min(24, band * 0.6);
+    // Each column is a stack: one segment per paper, most cited paper at the bottom
+    var stackOrder = (data.papers || []).filter(function (p) { return p.c; })
+      .slice().sort(function (a, b) { return b.n - a.n; });
+    var segsByPaper = {};
+    function focus(t) {
+      svg.classList.toggle('focusing', !!t);
+      for (var k in segsByPaper) segsByPaper[k].forEach(function (r) { r.classList.toggle('on', k === t); });
+    }
     years.forEach(function (d, i) {
       var cx = L + band * (i + 0.5), x0 = cx - bw / 2, y0 = y(d.n), y1 = y(0), r = Math.min(4, (y1 - y0) / 2);
-      // Column: 4px rounded top, square at the baseline
-      el('path', { class: 'bar' + (d.partial ? ' partial' : ''),
-        d: 'M' + x0 + ',' + y1 + 'V' + (y0 + r) + 'Q' + x0 + ',' + y0 + ' ' + (x0 + r) + ',' + y0 +
-           'H' + (x0 + bw - r) + 'Q' + (x0 + bw) + ',' + y0 + ' ' + (x0 + bw) + ',' + (y0 + r) + 'V' + y1 + 'Z' }, svg);
-      el('text', { x: cx, y: H - 6, class: 'tick', 'text-anchor': 'middle' }, svg).textContent = "'" + String(d.year).slice(2);
-      if (i === years.length - 1) {
-        el('text', { x: cx, y: y0 - 6, class: 'value', 'text-anchor': 'middle' }, svg).textContent = fmt(d.n);
-      }
+      // Column hit area first, so the empty space above a short column still shows the year total
       var hit = el('rect', { x: L + band * i, y: T, width: band, height: H - T - B, class: 'hit' }, svg);
       hit.addEventListener('pointermove', function (e) {
         showTip(e, '<b>' + d.year + '</b><br>' + fmt(d.n) + ' citations' + (d.partial ? '<br><span>year to ' + data.asOf.label + '</span>' : ''));
       });
       hit.addEventListener('pointerleave', hideTip);
+      // Clip the stack to a column shape: 4px rounded top, square at the baseline
+      var cid = 'col-clip-' + d.year;
+      var cp = el('clipPath', { id: cid }, svg);
+      el('path', { d: 'M' + x0 + ',' + y1 + 'V' + (y0 + r) + 'Q' + x0 + ',' + y0 + ' ' + (x0 + r) + ',' + y0 +
+           'H' + (x0 + bw - r) + 'Q' + (x0 + bw) + ',' + y0 + ' ' + (x0 + bw) + ',' + (y0 + r) + 'V' + y1 + 'Z' }, cp);
+      var g = el('g', { 'clip-path': 'url(#' + cid + ')', class: d.partial ? 'partial' : '' }, svg);
+      var acc = 0;
+      stackOrder.forEach(function (p) {
+        var v = p.c[d.year];
+        if (!v) return;
+        var ya = y(acc + v), yb = y(acc);
+        acc += v;
+        var seg = el('rect', { x: x0, y: ya, width: bw, height: Math.max(0, yb - ya), class: 'seg' }, g);
+        (segsByPaper[p.t] = segsByPaper[p.t] || []).push(seg);
+        seg.addEventListener('pointermove', function (e) {
+          focus(p.t);
+          showTip(e, '<b>' + p.t + '</b> (' + p.y + ')<br>' + fmt(v) + ' of ' + fmt(d.n) + ' citations in ' + d.year +
+            (d.partial ? '<br><span>year to ' + data.asOf.label + '</span>' : ''));
+        });
+        seg.addEventListener('pointerleave', function () { focus(null); hideTip(); });
+      });
+      el('text', { x: cx, y: H - 6, class: 'tick', 'text-anchor': 'middle' }, svg).textContent = "'" + String(d.year).slice(2);
+      if (i === years.length - 1) {
+        el('text', { x: cx, y: y0 - 6, class: 'value', 'text-anchor': 'middle' }, svg).textContent = fmt(d.n);
+      }
     });
     el('line', { x1: L, x2: W - R, y1: y(0), y2: y(0), class: 'axis' }, svg);
   })();

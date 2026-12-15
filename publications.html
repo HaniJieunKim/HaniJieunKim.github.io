@@ -14,7 +14,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&display=swap">
-    <link rel="stylesheet" href="stylesheet.css?v=12">
+    <link rel="stylesheet" href="stylesheet.css?v=14">
     <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
   </head>
   <body>
@@ -265,6 +265,10 @@
             <figcaption><span class="chart-title">h-index for career stage</span><span class="chart-sub">against Hirsch’s growth benchmarks</span></figcaption>
             <div id="chart-hindex"></div>
           </figure>
+          <figure class="chart wide">
+            <figcaption><span class="chart-title">Where the h-index comes from</span><span class="chart-sub">one bar per paper since 2019, most cited first; h is the last rank with at least that many citations</span></figcaption>
+            <div id="chart-papers"></div>
+          </figure>
         </div>
         <p class="metrics-note">The m-quotient divides the h-index by years since first paper, so researchers at different career stages can be compared. Hirsch (2005, <a href="https://doi.org/10.1073/pnas.0507655102">PNAS</a>) suggested m ≈ 1 marks a successful scientist, m ≈ 2 an outstanding one and m ≈ 3 a truly unique one. His benchmarks came from physics, and citation rates differ between fields, so treat them as a rough guide. Here h counts only papers since 2019 (16); my overall Scholar h-index, which includes earlier MSc work, is 19.</p>
         <details class="metrics-table">
@@ -273,8 +277,12 @@
             <thead><tr><th>Year</th><th>Citations</th></tr></thead>
             <tbody></tbody>
           </table>
+          <table id="papers-table">
+            <thead><tr><th>Rank</th><th>Paper</th><th>Year</th><th>Citations</th></tr></thead>
+            <tbody></tbody>
+          </table>
         </details>
-        <!-- To update: edit the numbers below from Google Scholar. hSinceStart = h-index counting only papers from careerStart onwards. -->
+        <!-- To update: edit the numbers below from Google Scholar. hSinceStart = h-index counting only papers from careerStart onwards. papers = every Scholar entry since careerStart with at least one citation. -->
         <script id="metrics-data" type="application/json">
 {
   "asOf": { "year": 2026, "label": "15 Dec 2026" },
@@ -288,6 +296,37 @@
     { "year": 2017, "n": 5 }, { "year": 2018, "n": 6 }, { "year": 2019, "n": 12 }, { "year": 2020, "n": 37 },
     { "year": 2021, "n": 75 }, { "year": 2022, "n": 113 }, { "year": 2023, "n": 173 }, { "year": 2024, "n": 234 },
     { "year": 2025, "n": 319 }, { "year": 2026, "n": 452, "partial": true }
+  ],
+  "papers": [
+    { "t": "scClassify", "y": 2020, "n": 176 },
+    { "t": "PhosR", "y": 2021, "n": 154 },
+    { "t": "Gene regulatory network review", "y": 2023, "n": 144 },
+    { "t": "CiteFuse", "y": 2020, "n": 136 },
+    { "t": "Spatially variable gene benchmark", "y": 2024, "n": 107 },
+    { "t": "Vascular senescence in the blood–brain barrier", "y": 2023, "n": 97 },
+    { "t": "Brain and retinal organoids", "y": 2022, "n": 66 },
+    { "t": "Multimodal integration benchmark", "y": 2025, "n": 57 },
+    { "t": "Allograft dysfunction atlas", "y": 2024, "n": 55 },
+    { "t": "Cepo", "y": 2021, "n": 40 },
+    { "t": "Tolerogenic dendritic cell signature", "y": 2021, "n": 39 },
+    { "t": "PhosR protocol", "y": 2021, "n": 34 },
+    { "t": "Fetal and mature retinal cell identity", "y": 2023, "n": 33 },
+    { "t": "scReClassify", "y": 2019, "n": 31 },
+    { "t": "Pluripotency network dynamics", "y": 2020, "n": 23 },
+    { "t": "Signalling heterogeneity", "y": 2021, "n": 19 },
+    { "t": "scClassify (bioRxiv)", "y": 2019, "n": 16 },
+    { "t": "Mesendoderm lineage contribution", "y": 2025, "n": 14 },
+    { "t": "Time-resolved phosphoproteome", "y": 2022, "n": 14 },
+    { "t": "bioRxiv preprint 2020.03.02.968388", "y": 2020, "n": 14 },
+    { "t": "Gene regulatory network review (second Scholar entry)", "y": 2023, "n": 10 },
+    { "t": "Stable phosphoproteome", "y": 2022, "n": 10 },
+    { "t": "Pan-cancer spatial profiling", "y": 2025, "n": 9 },
+    { "t": "LSD1", "y": 2022, "n": 7 },
+    { "t": "Cell identity beyond differential expression", "y": 2021, "n": 7 },
+    { "t": "Cotranslational targeting", "y": 2021, "n": 5 },
+    { "t": "Refate (bioRxiv)", "y": 2025, "n": 2 },
+    { "t": "Cortical organoids (bioRxiv)", "y": 2021, "n": 2 },
+    { "t": "Cilium and proteostasis in organoids", "y": 2025, "n": 1 }
   ],
   "benchmarks": [
     { "m": 1, "label": "successful" },

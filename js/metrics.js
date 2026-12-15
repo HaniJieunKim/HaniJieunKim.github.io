@@ -117,7 +117,6 @@
 
     // Me
     var px = x(careerYears), py = y(data.hSinceStart);
-    el('line', { x1: px, x2: px, y1: py, y2: y(0), class: 'drop' }, svg);
     el('circle', { cx: px, cy: py, r: 6, class: 'me-ring' }, svg);
     el('circle', { cx: px, cy: py, r: 4.5, class: 'me' }, svg);
     var lab = el('text', { x: px - 10, y: py - 12, class: 'value', 'text-anchor': 'end' }, svg);
@@ -130,7 +129,71 @@
     hitMe.addEventListener('pointerleave', hideTip);
   })();
 
+  // ---- Chart 3: one bar per paper, most cited first; the h-core is the bars left of the cut
+  var papers = (data.papers || []).slice().sort(function (a, b) { return b.n - a.n; });
+  var hCore = 0;
+  papers.forEach(function (p, i) { if (p.n >= i + 1) hCore = i + 1; });
+  function drawPapers() {
+    var box = holder.querySelector('#chart-papers');
+    if (!box || !papers.length) return;
+    box.innerHTML = '';
+    // Size the viewBox to the real width so text stays 11px on phones too
+    var W = Math.max(300, Math.round(box.clientWidth || 900)), H = 250, L = 40, R = 10, T = 22, B = 30;
+    var svg = el('svg', { viewBox: '0 0 ' + W + ' ' + H, role: 'img',
+      'aria-label': papers.length + ' papers since ' + startYear + ' sorted by citations; the first ' + hCore + ' each have at least ' + hCore + ' citations, giving an h-index of ' + hCore });
+    box.appendChild(svg);
+    var top = Math.ceil(papers[0].n / 50) * 50;
+    var y = function (v) { return T + (H - T - B) * (1 - v / top); };
+    for (var g = 0; g <= top; g += 50) {
+      el('line', { x1: L, x2: W - R, y1: y(g), y2: y(g), class: 'grid' }, svg);
+      el('text', { x: L - 8, y: y(g) + 4, class: 'tick', 'text-anchor': 'end' }, svg).textContent = g;
+    }
+    var band = (W - L - R) / papers.length, bw = Math.min(18, band * 0.62);
+    var bx = function (i) { return L + band * (i + 0.5); };
+    papers.forEach(function (p, i) {
+      var cx = bx(i), x0 = cx - bw / 2, y0 = y(p.n), y1 = y(0), r = Math.min(4, bw / 2, (y1 - y0) / 2);
+      el('path', { class: 'bar' + (i < hCore ? '' : ' outside'),
+        d: 'M' + x0 + ',' + y1 + 'V' + (y0 + r) + 'Q' + x0 + ',' + y0 + ' ' + (x0 + r) + ',' + y0 +
+           'H' + (x0 + bw - r) + 'Q' + (x0 + bw) + ',' + y0 + ' ' + (x0 + bw) + ',' + (y0 + r) + 'V' + y1 + 'Z' }, svg);
+      var rank = i + 1;
+      if (rank === 1 || rank % 5 === 0) {
+        el('text', { x: cx, y: H - 12, class: 'tick', 'text-anchor': 'middle' }, svg).textContent = rank;
+      }
+      var hit = el('rect', { x: L + band * i, y: T, width: band, height: H - T - B, class: 'hit' }, svg);
+      hit.addEventListener('pointermove', function (e) {
+        showTip(e, '<b>' + p.t + '</b> (' + p.y + ')<br>' + fmt(p.n) + ' citations · rank ' + rank +
+          '<br><span>' + (i < hCore ? 'counts toward h' : 'below the h cut') + '</span>');
+      });
+      hit.addEventListener('pointerleave', hideTip);
+    });
+    el('line', { x1: L, x2: W - R, y1: y(0), y2: y(0), class: 'axis' }, svg);
+    el('text', { x: (L + W - R) / 2, y: H - 0, class: 'axis-title', 'text-anchor': 'middle' }, svg).textContent = 'Papers, ranked by citations';
+    // The h cut: a dashed divider between rank h and h+1, and the matching citation level
+    var cut = L + band * hCore;
+    el('line', { x1: cut, x2: cut, y1: T - 8, y2: y(0), class: 'ref' }, svg);
+    el('line', { x1: L, x2: W - R, y1: y(hCore), y2: y(hCore), class: 'ref' }, svg);
+    // Label right of the cut, or left of it when there is not room (phones)
+    var right = cut + 190 < W - R, lx = right ? cut + 8 : cut - 8, anchor = right ? 'start' : 'end';
+    var txt = el('text', { x: lx, y: T + 4, class: 'value', 'text-anchor': anchor }, svg);
+    txt.textContent = 'h = ' + hCore;
+    var sub = el('text', { x: lx, y: T + 19, class: 'ref-label', 'text-anchor': anchor }, svg);
+    sub.textContent = hCore + ' papers with ≥ ' + hCore + ' citations';
+    el('text', { x: W - R, y: y(hCore) - 6, class: 'ref-label', 'text-anchor': 'end' }, svg).textContent = hCore + ' citations';
+  }
+  drawPapers();
+  var lastW = 0;
+  window.addEventListener('resize', function () {
+    var w = holder.querySelector('#chart-papers').clientWidth;
+    if (Math.abs(w - lastW) > 40) { lastW = w; drawPapers(); }
+  });
+
   // ---- Table view (same numbers, for screen readers and anyone who prefers a table)
+  var pb = holder.querySelector('#papers-table tbody');
+  if (pb) papers.forEach(function (p, i) {
+    var tr = document.createElement('tr');
+    tr.innerHTML = '<td>' + (i + 1) + '</td><td>' + p.t + '</td><td>' + p.y + '</td><td>' + fmt(p.n) + '</td>';
+    pb.appendChild(tr);
+  });
   var tb = holder.querySelector('#metrics-table tbody');
   years.forEach(function (d) {
     var tr = document.createElement('tr');

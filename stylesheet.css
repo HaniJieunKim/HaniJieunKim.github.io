@@ -994,11 +994,21 @@ html.night .theme-toggle-sun {
   color: var(--muted);
 }
 
-/* Entries where I played a lead role get a coloured left rule */
+/* Entries where I played a lead role get their own coloured left rule,
+   inset top and bottom so neighbouring papers never join into one line */
 .pub-entry.has-role {
-  border-left: 2px solid color-mix(in srgb, var(--page) 55%, transparent);
-  padding-left: 20px;
-  margin-left: 0;
+  position: relative;
+}
+
+.pub-entry.has-role::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 14px;
+  bottom: 12px;
+  width: 3px;
+  border-radius: 2px;
+  background: color-mix(in srgb, var(--page) 55%, transparent);
 }
 
 .pub-note {

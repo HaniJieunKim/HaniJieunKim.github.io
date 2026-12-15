@@ -55,6 +55,7 @@ then open <http://localhost:8000>. The site deploys from `main` / root via GitHu
 
 Designed and built with [Claude Code](https://claude.com/claude-code) (Claude Opus 5.5).
 Anyone is welcome to use this site as a template: fork the repository and swap in your own content.
+The code is under the [MIT licence](LICENSE); photos, the CV and the written content are not, so please replace them with your own.
 Package stickers belong to the CiteFuse, PhosR and Cepo projects; the Nature Methods thumbnail is
 from the scMultiBench repository.
 

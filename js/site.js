@@ -11,7 +11,7 @@ var NAV = [
 ];
 
 var FOOTER = 'Designed and built with <a href="https://claude.com/claude-code">Claude Code</a> (Claude Opus 5.5). ' +
-  'Feel free to use this site as a template: the code is on <a href="https://github.com/HaniJieunKim/HaniJieunKim.github.io">GitHub</a>. ' +
+  'Feel free to use this site as a template: the code is on <a href="https://github.com/HaniJieunKim/HaniJieunKim.github.io">GitHub</a> under the MIT licence. ' +
   'Last updated December 2026.';
 
 (function () {

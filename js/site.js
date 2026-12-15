@@ -35,7 +35,7 @@ var FOOTER = 'Designed and built with <a href="https://claude.com/claude-code">C
       '<nav class="site-nav" aria-label="Site">' + links + '</nav>' +
       '<a class="cv-button" href="' + CV + '" download="Kim_Hani_Jieun_CV.pdf">' +
         '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' +
-          '<path d="M12 4v11M7 10.5l5 5 5-5M5 19.5h14"></path></svg><span class="cv-long">Download&nbsp;</span>CV</a>' +
+          '<path d="M12 4v11M7 10.5l5 5 5-5M5 19.5h14"></path></svg><span class="cv-long">Download</span>CV</a>' +
       '<button type="button" id="theme-toggle" class="theme-toggle" aria-pressed="false" aria-label="Switch to night mode" title="Night mode">' +
         '<svg class="theme-toggle-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' +
           '<path d="M21 14.3A8.5 8.5 0 0 1 9.7 3 7 7 0 1 0 21 14.3z"></path></svg>' +

@@ -1,44 +1,58 @@
-/* Adapted from Alejandro Lozano's version of Jon Barron's template.
-   Lato is loaded from Google Fonts in each page's <head>.
-   Layout: a shared header (built by js/site.js), then <main class="container"> holding <section class="card"> blocks. */
+/* Theme: "latent space". Warm lab-notebook paper by day, a dark embedding space by night,
+   with a violet-to-teal gradient (latent → biology) as the signature accent.
+   Fonts (loaded in each page's <head>): Space Grotesk for headings, Inter for text, JetBrains Mono for labels.
+   Layout: a shared header (built by js/site.js), then <main class="container"> holding <section class="card"> blocks.
+   Originally adapted from Jon Barron's template. */
 
 :root {
-  --bg: #fafbfd;
-  --bg-end: #f8f9fc;
-  --card: #ffffff;
-  --card-hover: #fafbfd;
-  --text: #2c3e50;
-  --heading: #1a1a1a;
-  --muted: #5f6368;
-  --greeting: #4a5568;
-  --link: #1a73e8;
-  --link-hover: #f09228;
-  --border: #e8eaed;
-  --shadow: rgba(0, 0, 0, 0.08);
-  --hover-shadow: rgba(26, 115, 232, 0.1);
-  --highlight: #ffffd0;
-  --carousel: #1a73e8;
-  --indicator: #ccc;
+  --font-display: 'Space Grotesk', 'Inter', system-ui, sans-serif;
+  --font-body: 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, 'SF Mono', Menlo, monospace;
+
+  --bg: #f5f3ee;
+  --bg-end: #ece8df;
+  --card: #fffdf9;
+  --card-hover: #faf6ee;
+  --text: #2a2935;
+  --heading: #14131c;
+  --muted: #6b6878;
+  --greeting: #575468;
+  --accent: #5b3df5;
+  --accent-2: #00a38b;
+  --link: #5b3df5;
+  --link-hover: #e2466d;
+  --border: #e4dfd3;
+  --shadow: rgba(40, 30, 80, 0.07);
+  --hover-shadow: rgba(91, 61, 245, 0.14);
+  --highlight: #efe9ff;
+  --carousel: #5b3df5;
+  --indicator: #d6d0e2;
+  --grad: linear-gradient(100deg, #5b3df5 0%, #2f7cf6 48%, #00b39b 100%);
+  --card-edge: linear-gradient(135deg, rgba(91, 61, 245, 0.35), rgba(0, 179, 155, 0.2) 45%, var(--border) 70%);
   color-scheme: light;
 }
 
 html.night {
-  --bg: #0b1020;
-  --bg-end: #080c18;
-  --card: #141b2c;
-  --card-hover: #1a2338;
-  --text: #c8d2de;
-  --heading: #f2f5f9;
-  --muted: #8b97a8;
-  --greeting: #9aa8b8;
-  --link: #7eb6ff;
-  --link-hover: #f0a04a;
-  --border: #2a3550;
-  --shadow: rgba(0, 0, 0, 0.4);
-  --hover-shadow: rgba(126, 182, 255, 0.18);
-  --highlight: #3d3514;
-  --carousel: #7eb6ff;
-  --indicator: #4a5568;
+  --bg: #07070f;
+  --bg-end: #0d0b1c;
+  --card: #100f1e;
+  --card-hover: #17152b;
+  --text: #cfd0e4;
+  --heading: #f4f3ff;
+  --muted: #8f8daa;
+  --greeting: #a4a2c0;
+  --accent: #a48bff;
+  --accent-2: #45f0cf;
+  --link: #5fe6cf;
+  --link-hover: #ff7eb6;
+  --border: #252240;
+  --shadow: rgba(0, 0, 0, 0.5);
+  --hover-shadow: rgba(164, 139, 255, 0.22);
+  --highlight: #2a2150;
+  --carousel: #a48bff;
+  --indicator: #3a3658;
+  --grad: linear-gradient(100deg, #a48bff 0%, #6aa8ff 48%, #45f0cf 100%);
+  --card-edge: linear-gradient(135deg, rgba(164, 139, 255, 0.5), rgba(69, 240, 207, 0.18) 45%, rgba(37, 34, 64, 0.9) 70%);
   color-scheme: dark;
 }
 
@@ -51,7 +65,7 @@ body {
   background-color: var(--bg);
   background-image: linear-gradient(to bottom, var(--bg) 0%, var(--bg-end) 100%);
   background-attachment: fixed;
-  font-family: 'Lato', Verdana, Helvetica, sans-serif;
+  font-family: var(--font-body);
   font-size: 14px;
   line-height: 1.6;
   color: var(--text);
@@ -653,6 +667,137 @@ html.night .theme-toggle-sun {
   padding: 26px calc(16px + 2.5%) 30px;
   font-size: small;
   color: var(--muted);
+}
+
+/* Signature details */
+::selection {
+  background: var(--accent);
+  color: #fff;
+}
+
+h1, h2, h3,
+.site-title,
+.person-name,
+.software-name {
+  font-family: var(--font-display);
+}
+
+h2 {
+  font-weight: 600;
+  letter-spacing: -0.4px;
+}
+
+.card > h2::after {
+  content: '';
+  display: block;
+  width: 40px;
+  height: 3px;
+  margin-top: 8px;
+  border-radius: 2px;
+  background: var(--grad);
+}
+
+/* Cards get a hairline gradient edge, like a highlighted region in an embedding */
+.card,
+html.night .card {
+  border: 1px solid transparent;
+  background:
+    linear-gradient(var(--card), var(--card)) padding-box,
+    var(--card-edge) border-box;
+}
+
+/* Site title: a small node, as in the background graph */
+.site-title {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  letter-spacing: -0.3px;
+}
+
+.site-title::before {
+  content: '';
+  width: 11px;
+  height: 11px;
+  border-radius: 50%;
+  background: var(--grad);
+  box-shadow: 0 0 0 3px color-mix(in srgb, var(--accent) 18%, transparent), 0 0 12px color-mix(in srgb, var(--accent-2) 50%, transparent);
+}
+
+.site-nav a[aria-current="page"] {
+  color: #fff;
+  background: var(--grad);
+}
+
+html.night .site-nav a[aria-current="page"],
+html.night ::selection {
+  color: #0b0a16;
+}
+
+.name {
+  font-weight: 700;
+  letter-spacing: -1px;
+}
+
+.typed-greeting {
+  font-family: var(--font-mono);
+  font-size: 14px;
+  letter-spacing: 0;
+}
+
+.typed-nick--on {
+  color: transparent;
+  background: var(--grad);
+  -webkit-background-clip: text;
+  background-clip: text;
+}
+
+.typed-cursor {
+  color: var(--accent-2);
+}
+
+.profile-photo {
+  padding: 4px;
+  background: var(--grad);
+}
+
+/* Monospace labels: dates, years, metadata */
+.news-date,
+.pub-year,
+.entry-meta,
+.pub-tag,
+.group-title {
+  font-family: var(--font-mono);
+  letter-spacing: -0.2px;
+}
+
+.news-date {
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--accent);
+}
+
+.pub-year,
+.group-title {
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--accent);
+}
+
+.entry-meta {
+  font-style: normal;
+  font-size: 12px;
+}
+
+.pub-authors .me {
+  color: var(--accent);
+}
+
+.carousel-nav {
+  background: var(--grad);
+}
+
+.software-name {
+  font-size: 17px;
 }
 
 /* Phones and small tablets */

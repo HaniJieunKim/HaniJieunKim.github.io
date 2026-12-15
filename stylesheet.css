@@ -949,6 +949,109 @@ html.night .theme-toggle-sun {
   color: var(--muted);
 }
 
+/* Authorship roles (publications and selected papers) */
+.pub-authors sup,
+.paper-text sup,
+.role-legend sup {
+  font-family: var(--mono);
+  font-size: 0.72em;
+  font-weight: 700;
+  color: var(--page);
+  margin-left: 1px;
+}
+
+.pub-role {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin: 3px 0 2px;
+  padding: 1px 10px;
+  border-radius: 999px;
+  font-family: var(--mono);
+  font-size: 11.5px;
+  font-weight: 500;
+  line-height: 1.7;
+  white-space: nowrap;
+  vertical-align: middle;
+}
+
+.pub-entry .pub-role {
+  display: flex;
+  width: fit-content;
+}
+
+/* First author: solid; co-first: tinted; corresponding adds a ring; major contribution: outline */
+.pub-role.first {
+  background: var(--page);
+  color: #fff;
+}
+
+html.night .pub-role.first {
+  color: #161513;
+}
+
+.pub-role.cofirst {
+  background: color-mix(in srgb, var(--page) 16%, transparent);
+  color: var(--heading);
+}
+
+.pub-role.corr {
+  box-shadow: inset 0 0 0 1.5px var(--page);
+}
+
+.pub-role.major {
+  border: 1px dashed var(--muted);
+  color: var(--muted);
+}
+
+/* Entries where I played a lead role get a coloured left rule */
+.pub-entry.has-role {
+  border-left: 2px solid color-mix(in srgb, var(--page) 55%, transparent);
+  padding-left: 20px;
+  margin-left: 0;
+}
+
+.pub-note {
+  display: block;
+  margin-top: 6px;
+  max-width: 60em;
+  font-size: 14px;
+  line-height: 1.55;
+  color: var(--text);
+}
+
+.role-legend {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 10px;
+  margin-top: 18px;
+  padding: 12px 16px;
+  border: 1px solid var(--rule);
+  border-radius: 12px;
+  background: var(--surface);
+}
+
+.role-legend-label {
+  font-family: var(--mono);
+  font-size: 11.5px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin-right: 4px;
+}
+
+.role-legend-key {
+  margin-left: auto;
+  font-family: var(--mono);
+  font-size: 12px;
+  color: var(--muted);
+}
+
+.paper-text .pub-role {
+  margin-left: 8px;
+}
+
 /* Phones and small tablets */
 @media (max-width: 768px) {
   .site-header {

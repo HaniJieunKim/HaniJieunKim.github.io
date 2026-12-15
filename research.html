@@ -14,7 +14,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&display=swap">
-    <link rel="stylesheet" href="stylesheet.css?v=9">
+    <link rel="stylesheet" href="stylesheet.css?v=10">
     <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
   </head>
   <body>
@@ -61,7 +61,7 @@
 
       <section class="card" id="selected-publications">
         <h2>Selected Publications</h2>
-        <p class="section-lead"><em>*</em> denotes co-first authorship. The full list is on the <a href="publications.html">publications page</a> and <a href="https://scholar.google.com/citations?user=dVDoGfgAAAAJ&hl=en">Google Scholar</a>.</p>
+        <p class="section-lead"><sup>†</sup> co-first author, <sup>§</sup> corresponding author. The full list, with my role on each paper, is on the <a href="publications.html">publications page</a> and <a href="https://scholar.google.com/citations?user=dVDoGfgAAAAJ&hl=en">Google Scholar</a>.</p>
         <div class="papers-carousel-container">
           <button type="button" class="carousel-nav carousel-prev" aria-label="Previous paper">‹</button>
           <div class="papers-carousel-wrapper">
@@ -109,7 +109,7 @@
                 <br>
                 Harry Robertson, <strong>Hani Jieun Kim</strong>, Jennifer Li, Nicholas Robertson, Paul Robertson, Elvira Jimenez-Vera, Farhan Ameen, Andy Tran, Katie Trinh, Philip J. O'Connell, Jean Y. H. Yang, Natasha M. Rogers, Ellis Patrick
                 <br>
-                <em>Nature Medicine 2024</em>
+                <em>Nature Medicine 2024</em> <span class="pub-role major">Major contribution</span>
                 <br>
                 <span class="paper-links"><a href="https://doi.org/10.1038/s41591-024-03030-6">paper</a></span>
                 <p class="paper-summary">Drawing on 150 datasets and more than 12,000 heart, lung, liver and kidney transplant samples, we find genes that track allograft dysfunction across organs, and show that a transfer-learning model that borrows information between organs classifies dysfunction better than single-organ models, with validation in a prospective kidney transplant cohort.</p>
@@ -124,9 +124,9 @@
               <div class="paper-text">
                 <a href="https://doi.org/10.1186/s13059-023-03145-y"><span class="papertitle">Evaluating spatially variable gene detection methods for spatial transcriptomics data</span></a>
                 <br>
-                Carissa Chen, <strong>Hani Jieun Kim</strong>, Pengyi Yang
+                Carissa Chen<sup>†</sup>, <strong>Hani Jieun Kim</strong><sup>†§</sup>, Pengyi Yang<sup>§</sup>
                 <br>
-                <em>Genome Biology 2024</em>
+                <em>Genome Biology 2024</em> <span class="pub-role cofirst corr">Co-first &amp; corresponding</span>
                 <br>
                 <span class="paper-links"><a href="https://doi.org/10.1186/s13059-023-03145-y">paper</a> / <a href="https://github.com/PYangLab/SVGbench">code</a></span>
                 <p class="paper-summary">A systematic comparison of popular spatially variable gene detection methods across many tissues, technologies and resolutions: how much the methods agree, whether their p-values can be trusted, how accurate and robust they are, how well their genes recover spatial domains, and what they cost in time and memory.</p>
@@ -143,7 +143,7 @@
                 <br>
                 <strong>Hani Jieun Kim</strong>, Michelle O'Hara-Wright, Daniel Kim, To Ha Loi, Benjamin Y. Lim, Robyn V. Jamieson, Anai Gonzalez-Cordero, Pengyi Yang
                 <br>
-                <em>Stem Cell Reports 2023</em>
+                <em>Stem Cell Reports 2023</em> <span class="pub-role first">First author</span>
                 <br>
                 <span class="paper-links"><a href="https://doi.org/10.1016/j.stemcr.2022.12.002">paper</a></span>
                 <p class="paper-summary">We built a meta-atlas of human eye cell identity spanning development into adulthood, found new markers of major retinal cell types and their maturation, and used the map to benchmark how faithfully retinal organoids from different culture protocols recapitulate the human retina.</p>
@@ -158,9 +158,9 @@
               <div class="paper-text">
                 <a href="https://doi.org/10.1016/j.isci.2022.105049"><span class="papertitle">Integrative analysis reveals histone demethylase LSD1 promotes RNA polymerase II pausing</span></a>
                 <br>
-                <strong>Hani Jieun Kim</strong>, Pishun Li, Taiyun Kim, Andrew J. Oldfield, Xiaofeng Zheng, Pengyi Yang
+                <strong>Hani Jieun Kim</strong><sup>†</sup>, Pishun Li<sup>†</sup>, Taiyun Kim, Andrew J. Oldfield, Xiaofeng Zheng, Pengyi Yang
                 <br>
-                <em>iScience 2022</em>
+                <em>iScience 2022</em> <span class="pub-role cofirst">Co-first</span>
                 <br>
                 <span class="paper-links"><a href="https://doi.org/10.1016/j.isci.2022.105049">paper</a></span>
                 <p class="paper-summary">In mouse embryonic stem cells, LSD1 promotes RNA polymerase II pausing: knocking it down mostly affects highly paused genes, and it works with the pause-release factor MYC, recruiting it to a shared set of genes enriched for housekeeping functions.</p>
@@ -177,7 +177,7 @@
                 <br>
                 <strong>Hani Jieun Kim</strong>, Kevin Wang, Carissa Chen, Yingxin Lin, Patrick P. L. Tam, David M. Lin, Jean Y. H. Yang, Pengyi Yang
                 <br>
-                <em>Nature Computational Science 2021</em>
+                <em>Nature Computational Science 2021</em> <span class="pub-role first">First author</span>
                 <br>
                 <span class="paper-links"><a href="https://doi.org/10.1038/s43588-021-00172-2">paper</a> / <a href="https://github.com/PYangLab/Cepo">code</a> / <a href="https://bioconductor.org/packages/Cepo">Bioconductor</a></span>
                 <p class="paper-summary">Cepo ranks genes by differential stability, meaning how consistently they are expressed in one cell type compared with others, rather than by shifts in mean expression. The resulting cell identity genes improve cell type assignment, spatial mapping of single cells and lineage inference.</p>
@@ -192,9 +192,9 @@
               <div class="paper-text">
                 <a href="https://doi.org/10.1016/j.celrep.2021.108771"><span class="papertitle">PhosR enables processing and functional analysis of phosphoproteomic data</span></a>
                 <br>
-                <strong>Hani Jieun Kim</strong>*, Taiyun Kim*, Nolan J. Hoffman, Di Xiao, David E. James, Sean J. Humphrey, Pengyi Yang
+                <strong>Hani Jieun Kim</strong><sup>†</sup>, Taiyun Kim<sup>†</sup>, Nolan J. Hoffman, Di Xiao, David E. James, Sean J. Humphrey, Pengyi Yang
                 <br>
-                <em>Cell Reports 2021</em>
+                <em>Cell Reports 2021</em> <span class="pub-role cofirst">Co-first</span>
                 <br>
                 <span class="paper-links"><a href="https://doi.org/10.1016/j.celrep.2021.108771">paper</a> / <a href="https://doi.org/10.1016/j.xpro.2021.100585">protocol</a> / <a href="https://github.com/PYangLab/PhosR">code</a> / <a href="https://bioconductor.org/packages/PhosR">Bioconductor</a></span>
                 <p class="paper-summary">A set of R tools for mass-spectrometry phosphoproteomics: imputation and normalisation anchored on stably phosphorylated sites, kinase–substrate prediction, and a signalome method that groups kinases into signalling modules to summarise how they act together.</p>
@@ -209,9 +209,9 @@
               <div class="paper-text">
                 <a href="https://doi.org/10.1093/bioinformatics/btaa282"><span class="papertitle">CiteFuse enables multi-modal analysis of CITE-seq data</span></a>
                 <br>
-                <strong>Hani Jieun Kim</strong>*, Yingxin Lin*, Thomas A. Geddes, Jean Yee Hwa Yang, Pengyi Yang
+                <strong>Hani Jieun Kim</strong><sup>†</sup>, Yingxin Lin<sup>†</sup>, Thomas A. Geddes, Jean Yee Hwa Yang, Pengyi Yang
                 <br>
-                <em>Bioinformatics 2020</em>
+                <em>Bioinformatics 2020</em> <span class="pub-role cofirst">Co-first</span>
                 <br>
                 <span class="paper-links"><a href="https://doi.org/10.1093/bioinformatics/btaa282">paper</a> / <a href="https://github.com/SydneyBioX/CiteFuse">code</a> / <a href="https://sydneybiox.github.io/CiteFuse/">docs</a> / <a href="https://bioconductor.org/packages/CiteFuse">Bioconductor</a></span>
                 <p class="paper-summary">An R package for CITE-seq, which measures RNA and surface proteins in the same cells. It handles doublet detection, fuses the two modalities for clustering, and supports differential RNA and protein expression, antibody-derived tag evaluation and ligand–receptor analysis.</p>
@@ -228,7 +228,7 @@
                 <br>
                 <strong>Hani Jieun Kim</strong>, Pierre Osteil, Sean J. Humphrey, Senthilkumar Cinghu, Andrew J. Oldfield, Ellis Patrick, Emilie E. Wilkie, Guangdun Peng, Shengbao Suo, Raja Jothi, Patrick P. L. Tam, Pengyi Yang
                 <br>
-                <em>Nucleic Acids Research 2020</em>
+                <em>Nucleic Acids Research 2020</em> <span class="pub-role first">First author</span>
                 <br>
                 <span class="paper-links"><a href="https://doi.org/10.1093/nar/gkz1179">paper</a></span>
                 <p class="paper-summary">Combining time-resolved trans-omic data with transcription factor binding and chromatin conformation, we identified the targets of key transcription factors and reconstructed the networks that carry mouse embryonic stem cells from naive towards formative pluripotency, pinpointing when the transition happens.</p>

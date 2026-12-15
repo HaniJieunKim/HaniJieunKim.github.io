@@ -14,7 +14,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&display=swap">
-    <link rel="stylesheet" href="stylesheet.css?v=9">
+    <link rel="stylesheet" href="stylesheet.css?v=10">
     <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
   </head>
   <body>
@@ -24,7 +24,15 @@
     <main class="container">
       <section class="card">
         <h2>Publications</h2>
-        <p class="section-lead">32 papers, newest first. * marks co-first authorship and “…” stands for authors left out to keep long lists short; every title links to the paper. For citations and anything newer, see <a href="https://scholar.google.com/citations?user=dVDoGfgAAAAJ&hl=en">Google Scholar</a>.</p>
+        <p class="section-lead">33 papers, newest first. Every title links to the paper; “…” stands for authors left out to keep long lists short. For citations and anything newer, see <a href="https://scholar.google.com/citations?user=dVDoGfgAAAAJ&hl=en">Google Scholar</a>.</p>
+        <div class="role-legend">
+          <span class="role-legend-label">My role</span>
+          <span class="pub-role first">First author</span>
+          <span class="pub-role cofirst">Co-first</span>
+          <span class="pub-role cofirst corr">Co-first &amp; corresponding</span>
+          <span class="pub-role major">Major contribution</span>
+          <span class="role-legend-key"><sup>†</sup> co-first author &nbsp; <sup>§</sup> corresponding author</span>
+        </div>
         <h3 class="pub-year">2026</h3>
         <ul class="pub-list">
           <li class="pub-entry">
@@ -40,6 +48,13 @@
         </ul>
         <h3 class="pub-year">2025</h3>
         <ul class="pub-list">
+          <li class="pub-entry has-role">
+            <a class="pub-title" href="https://doi.org/10.1158/0008-5472.CAN-25-2181">Pan-cancer spatial profiling reveals conserved subtypes and niches of cancer-associated fibroblasts</a>
+            <span class="pub-role cofirst">Co-first</span>
+            <span class="pub-authors"><b class="me">Kim HJ</b><sup>†</sup>, Ruan T<sup>†</sup>, Swarbrick A</span>
+            <span class="pub-venue"><em>Cancer Research</em>, 2025<span class="pub-tag">invited commentary</span> &nbsp; <a href="https://doi.org/10.1158/0008-5472.CAN-25-2181">paper</a></span>
+            <span class="pub-note">Invited commentary on a study that defined cancer-associated fibroblast subtypes by their spatial neighbourhoods alone, and why making spatial context the defining axis of fibroblast identity matters for ecosystem-targeted therapy.</span>
+          </li>
           <li class="pub-entry">
             <a class="pub-title" href="https://doi.org/10.1038/s41467-025-68106-4">Phosphoproteomics of aged insulin-resistant bone identifies P70S6K phosphorylation of AFF4 as a gene-specific transcriptional regulator</a>
             <span class="pub-authors">Dutt M, Liao L, <b class="me">Kim HJ</b>, … Sims NA, Parker BL</span>
@@ -73,15 +88,19 @@
         </ul>
         <h3 class="pub-year">2024</h3>
         <ul class="pub-list">
-          <li class="pub-entry">
+          <li class="pub-entry has-role">
             <a class="pub-title" href="https://doi.org/10.1038/s41591-024-03030-6">Decoding the hallmarks of allograft dysfunction with a comprehensive pan-organ transcriptomic atlas</a>
+            <span class="pub-role major">Major contribution</span>
             <span class="pub-authors">Robertson H, <b class="me">Kim HJ</b>, Li J, Robertson N, Robertson P, Jimenez-Vera E, Ameen F, Tran A, Trinh K, O'Connell PJ, Yang JYH, Rogers NM, Patrick E</span>
             <span class="pub-venue"><em>Nature Medicine</em>, 2024 &nbsp; <a href="https://doi.org/10.1038/s41591-024-03030-6">paper</a></span>
+            <span class="pub-note">Found a transcriptomic hallmark of transplant dysfunction shared across heart, lung, liver and kidney; I contributed the integrative analysis, and a cross-organ model built on it was validated prospectively in kidney transplant recipients.</span>
           </li>
-          <li class="pub-entry">
+          <li class="pub-entry has-role">
             <a class="pub-title" href="https://doi.org/10.1186/s13059-023-03145-y">Evaluating spatially variable gene detection methods for spatial transcriptomics data</a>
-            <span class="pub-authors">Chen C, <b class="me">Kim HJ</b>, Yang P</span>
+            <span class="pub-role cofirst corr">Co-first & corresponding</span>
+            <span class="pub-authors">Chen C<sup>†</sup>, <b class="me">Kim HJ</b><sup>†§</sup>, Yang P<sup>§</sup></span>
             <span class="pub-venue"><em>Genome Biology</em>, 2024 &nbsp; <a href="https://doi.org/10.1186/s13059-023-03145-y">paper</a> / <a href="https://github.com/PYangLab/SVGbench">code</a></span>
+            <span class="pub-note">A systematic benchmark showing that widely used spatially variable gene methods disagree substantially, so method choice shapes biological conclusions; it now guides how the field chooses spatial methods.</span>
           </li>
         </ul>
         <h3 class="pub-year">2023</h3>
@@ -96,28 +115,34 @@
             <span class="pub-authors">Kim D, Tran A, <b class="me">Kim HJ</b>, Lin Y, Yang JYH, Yang P</span>
             <span class="pub-venue"><em>npj Systems Biology and Applications</em>, 2023<span class="pub-tag">review</span> &nbsp; <a href="https://doi.org/10.1038/s41540-023-00312-6">paper</a></span>
           </li>
-          <li class="pub-entry">
+          <li class="pub-entry has-role">
             <a class="pub-title" href="https://doi.org/10.1016/j.xpro.2023.102203">PAD2: interactive exploration of transcription factor genomic colocalization using ChIP-seq data</a>
-            <span class="pub-authors">Kim T, <b class="me">Kim HJ</b>, Oldfield AJ, Yang P</span>
+            <span class="pub-role cofirst">Co-first</span>
+            <span class="pub-authors">Kim T<sup>†</sup>, <b class="me">Kim HJ</b><sup>†</sup>, Oldfield AJ, Yang P</span>
             <span class="pub-venue"><em>STAR Protocols</em>, 2023 &nbsp; <a href="https://doi.org/10.1016/j.xpro.2023.102203">paper</a></span>
+            <span class="pub-note">A step-by-step protocol for PAD2, an interactive resource for exploring how transcription factors co-localise across the genome.</span>
           </li>
           <li class="pub-entry">
             <a class="pub-title" href="https://doi.org/10.12688/f1000research.130623.2">Thinking process templates for constructing data stories with SCDNEY</a>
             <span class="pub-authors">Cao Y, Tran A, <b class="me">Kim H</b>, Robertson N, Lin Y, Torkel M, Yang P, Patrick E, Ghazanfar S, Yang J</span>
             <span class="pub-venue"><em>F1000Research</em>, 2023 &nbsp; <a href="https://doi.org/10.12688/f1000research.130623.2">paper</a></span>
           </li>
-          <li class="pub-entry">
+          <li class="pub-entry has-role">
             <a class="pub-title" href="https://doi.org/10.1016/j.stemcr.2022.12.002">Comprehensive characterization of fetal and mature retinal cell identity to assess the fidelity of retinal organoids</a>
+            <span class="pub-role first">First author</span>
             <span class="pub-authors"><b class="me">Kim HJ</b>, O'Hara-Wright M, Kim D, Loi TH, Lim BY, Jamieson RV, Gonzalez-Cordero A, Yang P</span>
             <span class="pub-venue"><em>Stem Cell Reports</em>, 2023 &nbsp; <a href="https://doi.org/10.1016/j.stemcr.2022.12.002">paper</a></span>
+            <span class="pub-note">Among the first frameworks to measure how faithfully retinal organoids reproduce the human eye, built on a fetal-to-adult retinal meta-atlas that also yielded candidate photoreceptor surface markers for cell therapy.</span>
           </li>
         </ul>
         <h3 class="pub-year">2022</h3>
         <ul class="pub-list">
-          <li class="pub-entry">
+          <li class="pub-entry has-role">
             <a class="pub-title" href="https://doi.org/10.1016/j.isci.2022.105049">Integrative analysis reveals histone demethylase LSD1 promotes RNA polymerase II pausing</a>
-            <span class="pub-authors"><b class="me">Kim HJ</b>, Li P, Kim T, Oldfield AJ, Zheng X, Yang P</span>
+            <span class="pub-role cofirst">Co-first</span>
+            <span class="pub-authors"><b class="me">Kim HJ</b><sup>†</sup>, Li P<sup>†</sup>, Kim T, Oldfield AJ, Zheng X, Yang P</span>
             <span class="pub-venue"><em>iScience</em>, 2022 &nbsp; <a href="https://doi.org/10.1016/j.isci.2022.105049">paper</a></span>
+            <span class="pub-note">Integrating multi-omic data revealed an unexpected role for the histone demethylase LSD1 in promoting RNA polymerase II pausing, working with MYC at housekeeping genes.</span>
           </li>
           <li class="pub-entry">
             <a class="pub-title" href="https://doi.org/10.1016/j.isci.2022.104489">Time-resolved phosphoproteome and proteome analysis reveals kinase signaling on master transcription factors during myogenesis</a>
@@ -137,30 +162,38 @@
         </ul>
         <h3 class="pub-year">2021</h3>
         <ul class="pub-list">
-          <li class="pub-entry">
+          <li class="pub-entry has-role">
             <a class="pub-title" href="https://doi.org/10.1038/s43588-021-00172-2">Uncovering cell identity through differential stability with Cepo</a>
+            <span class="pub-role first">First author</span>
             <span class="pub-authors"><b class="me">Kim HJ</b>, Wang K, Chen C, Lin Y, Tam PPL, Lin DM, Yang JYH, Yang P</span>
             <span class="pub-venue"><em>Nature Computational Science</em>, 2021 &nbsp; <a href="https://doi.org/10.1038/s43588-021-00172-2">paper</a> / <a href="https://github.com/PYangLab/Cepo">code</a> / <a href="https://bioconductor.org/packages/Cepo">Bioconductor</a></span>
+            <span class="pub-note">Introduced differential stability: defining cell identity by how consistently a gene is expressed rather than how much, which improves cell type assignment, spatial mapping and lineage inference.</span>
           </li>
           <li class="pub-entry">
             <a class="pub-title" href="https://doi.org/10.3389/fimmu.2021.733231">Transcriptomic analysis identifies a tolerogenic dendritic cell signature</a>
             <span class="pub-authors">Robertson H, Li J, <b class="me">Kim HJ</b>, Rhodes JW, Harman AN, Patrick E, Rogers NM</span>
             <span class="pub-venue"><em>Frontiers in Immunology</em>, 2021 &nbsp; <a href="https://doi.org/10.3389/fimmu.2021.733231">paper</a></span>
           </li>
-          <li class="pub-entry">
+          <li class="pub-entry has-role">
             <a class="pub-title" href="https://doi.org/10.1016/j.xpro.2021.100585">Protocol for the processing and downstream analysis of phosphoproteomic data with PhosR</a>
-            <span class="pub-authors"><b class="me">Kim HJ</b>, Kim T, Xiao D, Yang P</span>
+            <span class="pub-role cofirst">Co-first</span>
+            <span class="pub-authors"><b class="me">Kim HJ</b><sup>†</sup>, Kim T<sup>†</sup>, Xiao D, Yang P</span>
             <span class="pub-venue"><em>STAR Protocols</em>, 2021 &nbsp; <a href="https://doi.org/10.1016/j.xpro.2021.100585">paper</a></span>
+            <span class="pub-note">A practical walkthrough that lets labs without dedicated computational support run the full PhosR workflow.</span>
           </li>
-          <li class="pub-entry">
+          <li class="pub-entry has-role">
             <a class="pub-title" href="https://doi.org/10.1186/s13619-021-00083-7">Defining cell identity beyond the premise of differential gene expression</a>
+            <span class="pub-role first">First author</span>
             <span class="pub-authors"><b class="me">Kim HJ</b>, Tam PPL, Yang P</span>
             <span class="pub-venue"><em>Cell Regeneration</em>, 2021 &nbsp; <a href="https://doi.org/10.1186/s13619-021-00083-7">paper</a></span>
+            <span class="pub-note">A perspective arguing that cell identity needs more than differential expression to define it, setting out the thinking behind Cepo.</span>
           </li>
-          <li class="pub-entry">
+          <li class="pub-entry has-role">
             <a class="pub-title" href="https://doi.org/10.1016/j.celrep.2021.108771">PhosR enables processing and functional analysis of phosphoproteomic data</a>
-            <span class="pub-authors"><b class="me">Kim HJ</b>*, Kim T*, Hoffman NJ, Xiao D, James DE, Humphrey SJ, Yang P</span>
+            <span class="pub-role cofirst">Co-first</span>
+            <span class="pub-authors"><b class="me">Kim HJ</b><sup>†</sup>, Kim T<sup>†</sup>, Hoffman NJ, Xiao D, James DE, Humphrey SJ, Yang P</span>
             <span class="pub-venue"><em>Cell Reports</em>, 2021 &nbsp; <a href="https://doi.org/10.1016/j.celrep.2021.108771">paper</a> / <a href="https://github.com/PYangLab/PhosR">code</a> / <a href="https://bioconductor.org/packages/PhosR">Bioconductor</a></span>
+            <span class="pub-note">Brought single-cell-style statistics to phosphoproteomics: normalisation anchored on stably phosphorylated sites, kinase–substrate prediction, and a signalome that groups kinases into signalling modules.</span>
           </li>
           <li class="pub-entry">
             <a class="pub-title" href="https://doi.org/10.1016/j.isci.2021.102118">Signaling heterogeneity is defined by pathway architecture and intercellular variability in protein expression</a>
@@ -170,20 +203,24 @@
         </ul>
         <h3 class="pub-year">2020</h3>
         <ul class="pub-list">
-          <li class="pub-entry">
+          <li class="pub-entry has-role">
             <a class="pub-title" href="https://doi.org/10.1093/bioinformatics/btaa282">CiteFuse enables multi-modal analysis of CITE-seq data</a>
-            <span class="pub-authors"><b class="me">Kim HJ</b>*, Lin Y*, Geddes TA, Yang JYH, Yang P</span>
+            <span class="pub-role cofirst">Co-first</span>
+            <span class="pub-authors"><b class="me">Kim HJ</b><sup>†</sup>, Lin Y<sup>†</sup>, Geddes TA, Yang JYH, Yang P</span>
             <span class="pub-venue"><em>Bioinformatics</em>, 2020 &nbsp; <a href="https://doi.org/10.1093/bioinformatics/btaa282">paper</a> / <a href="https://github.com/SydneyBioX/CiteFuse">code</a> / <a href="https://bioconductor.org/packages/CiteFuse">Bioconductor</a></span>
+            <span class="pub-note">One of the first tools to integrate RNA and surface-protein measurements from CITE-seq, recommended as state of the art in the Nature Reviews Genetics best-practice guide to multimodal single-cell analysis.</span>
           </li>
           <li class="pub-entry">
             <a class="pub-title" href="https://doi.org/10.15252/msb.20199389">scClassify: sample size estimation and multiscale classification of cells using single and multiple reference</a>
             <span class="pub-authors">Lin Y, Cao Y, <b class="me">Kim HJ</b>, Salim A, Speed TP, Lin DM, Yang P, Yang JYH</span>
             <span class="pub-venue"><em>Molecular Systems Biology</em>, 2020 &nbsp; <a href="https://doi.org/10.15252/msb.20199389">paper</a></span>
           </li>
-          <li class="pub-entry">
+          <li class="pub-entry has-role">
             <a class="pub-title" href="https://doi.org/10.1093/nar/gkz1179">Transcriptional network dynamics during the progression of pluripotency revealed by integrative statistical learning</a>
+            <span class="pub-role first">First author</span>
             <span class="pub-authors"><b class="me">Kim HJ</b>, Osteil P, Humphrey SJ, Cinghu S, Oldfield AJ, Patrick E, Wilkie EE, Peng G, Suo S, Jothi R, Tam PPL, Yang P</span>
             <span class="pub-venue"><em>Nucleic Acids Research</em>, 2020 &nbsp; <a href="https://doi.org/10.1093/nar/gkz1179">paper</a></span>
+            <span class="pub-note">Combined time-resolved trans-omic data with transcription factor binding and chromatin conformation to reconstruct the networks that carry stem cells from naive to formative pluripotency, and pinpoint when the switch happens.</span>
           </li>
         </ul>
         <h3 class="pub-year">2019</h3>

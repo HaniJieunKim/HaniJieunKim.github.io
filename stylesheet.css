@@ -559,6 +559,15 @@ html.night .theme-toggle-sun {
   aspect-ratio: 4 / 5;
 }
 
+/* Landscape pairs keep a wide crop */
+.news-photo.pair.landscape {
+  max-width: 640px;
+}
+
+.news-photo.pair.landscape img {
+  aspect-ratio: 3 / 2;
+}
+
 .news-photo.pair figcaption {
   grid-column: 1 / -1;
   margin-top: 0;

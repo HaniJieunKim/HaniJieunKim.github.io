@@ -31,8 +31,6 @@ uploads the site and switches on Pages, over HTTPS, so no SSH key is needed. Run
 
 ## Credits
 
-Template by [Jon Barron](https://github.com/jonbarron/jonbarron_website), by way of
-[Alejandro Lozano](https://alejandro-lozano-dev.github.io/alejandro/)'s version; the Software
-section and separate publications page follow [Yingxin Lin](https://yingxinlin.github.io/)'s site.
+Template by [Jon Barron](https://github.com/jonbarron/jonbarron_website).
 Package stickers belong to the CiteFuse, PhosR and Cepo projects; the Nature Methods thumbnail is
 from the scMultiBench repository.

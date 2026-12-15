@@ -1,288 +1,221 @@
-<!DOCTYPE HTML>
+<!DOCTYPE html>
 <html lang="en">
   <head>
-    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    <meta charset="UTF-8">
     <title>Publications · Hani Jieun Kim</title>
     <meta name="author" content="Hani Jieun Kim">
     <meta name="description" content="Publications by Hani Jieun Kim on single-cell and multi-omic methods, cell identity, organoids and embryo models.">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="color-scheme" content="light dark">
-    <meta property="og:title" content="Hani Jieun Kim">
+    <meta property="og:title" content="Publications · Hani Jieun Kim">
     <meta property="og:description" content="Computational biologist working on single-cell and multi-omic methods, cell identity, and stem-cell-derived models.">
     <meta property="og:image" content="https://hanijieunkim.github.io/images/hani.jpg">
-    <script>
-      (function () {
-        var KEY = 'theme';
-        function apply(night) {
-          document.documentElement.classList.toggle('night', night);
-        }
-        var saved = null;
-        try { saved = localStorage.getItem(KEY); } catch (e) {}
-        var forced = null;
-        try {
-          var q = new URLSearchParams(window.location.search).get('theme');
-          if (q === 'night') forced = true;
-          if (q === 'day') forced = false;
-        } catch (e) {}
-        var night = forced !== null
-          ? forced
-          : (saved === 'night' || (!saved && window.matchMedia('(prefers-color-scheme: dark)').matches));
-        apply(night);
-        window.__setTheme = function (night, persist) {
-          apply(night);
-          if (persist !== false) {
-            try { localStorage.setItem(KEY, night ? 'night' : 'day'); } catch (e) {}
-          }
-          document.dispatchEvent(new CustomEvent('themechange', { detail: { night: night } }));
-        };
-        try {
-          window.matchMedia('(prefers-color-scheme: dark)').addEventListener('change', function (e) {
-            try { if (localStorage.getItem(KEY)) return; } catch (err) {}
-            window.__setTheme(e.matches, false);
-          });
-        } catch (e) {}
-      })();
-    </script>
+    <script src="js/theme.js"></script>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,400;0,700;1,400;1,700&display=swap">
-    <link rel="stylesheet" type="text/css" href="stylesheet.css?v=1">
+    <link rel="stylesheet" href="stylesheet.css?v=5">
     <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
   </head>
   <body>
-    
-    <button type="button" id="theme-toggle" class="theme-toggle" aria-pressed="false" aria-label="Switch to night mode" title="Night mode">
-      <svg class="theme-toggle-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-        <path d="M21 14.3A8.5 8.5 0 0 1 9.7 3 7 7 0 1 0 21 14.3z"></path>
-      </svg>
-      <svg class="theme-toggle-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-        <circle cx="12" cy="12" r="4.2"></circle>
-        <path d="M12 2.5v2.2M12 19.3v2.2M4.7 4.7l1.6 1.6M17.7 17.7l1.6 1.6M2.5 12h2.2M19.3 12h2.2M4.7 19.3l1.6-1.6M17.7 6.3l1.6-1.6"></path>
-      </svg>
-    </button>
-    <table style="width:100%;max-width:1080px;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;">
-      <tbody>
-        <tr>
-          <td style="padding:0px">
-            <nav class="site-nav" aria-label="Site">
-              <a href="index.html">Home</a>
-              <a href="publications.html" aria-current="page">Publications</a>
-            </nav>
-            <div class="page-wrap">
-              <h2>Publications</h2>
-              <p class="page-lead">32 papers, newest first. * marks co-first authorship and “…” stands for authors left out to keep long lists short; every title links to the paper. For citations and anything newer, see <a href="https://scholar.google.com/citations?user=dVDoGfgAAAAJ&hl=en">Google Scholar</a>.</p>
-              <div class="pubs-card">
-                <h3 class="pub-year">2026</h3>
-                <ul class="pub-list">
-                  <li class="pub-entry">
-                    <a class="pub-title" href="https://doi.org/10.1016/j.cels.2026.101738">Systematic transcriptomic evaluation of blastoid models of early human development</a>
-                    <span class="pub-authors">Long S, <b class="me">Kim HJ</b>, Salehin N, Huang H, Zhang X, Jothi R, Yang P</span>
-                    <span class="pub-venue"><em>Cell Systems</em>, 2026 &nbsp; <a href="https://doi.org/10.1016/j.cels.2026.101738">paper</a></span>
-                  </li>
-                  <li class="pub-entry">
-                    <a class="pub-title" href="https://doi.org/10.1038/s12276-026-01814-z">Oxygen-dependent subcellular redistribution of PHD3 links the hypoxic microenvironment to mitochondrial metabolic reprogramming in ccRCC</a>
-                    <span class="pub-authors">Sim J, Lim S, Lee C, <b class="me">Kim HJ</b>, … Lee H, Yoon H</span>
-                    <span class="pub-venue"><em>Experimental &amp; Molecular Medicine</em>, 2026 &nbsp; <a href="https://doi.org/10.1038/s12276-026-01814-z">paper</a></span>
-                  </li>
-                </ul>
-                <h3 class="pub-year">2025</h3>
-                <ul class="pub-list">
-                  <li class="pub-entry">
-                    <a class="pub-title" href="https://doi.org/10.1038/s41467-025-68106-4">Phosphoproteomics of aged insulin-resistant bone identifies P70S6K phosphorylation of AFF4 as a gene-specific transcriptional regulator</a>
-                    <span class="pub-authors">Dutt M, Liao L, <b class="me">Kim HJ</b>, … Sims NA, Parker BL</span>
-                    <span class="pub-venue"><em>Nature Communications</em>, 2025 &nbsp; <a href="https://doi.org/10.1038/s41467-025-68106-4">paper</a></span>
-                  </li>
-                  <li class="pub-entry">
-                    <a class="pub-title" href="https://doi.org/10.1038/s41467-025-65888-5">Histone methyltransferase PRDM9 promotes survival of drug-tolerant persister cells in glioblastoma</a>
-                    <span class="pub-authors">Joun GL, Kempe EG, Chen B, … <b class="me">Kim H</b>, Yang P, … Don AS, Munoz L</span>
-                    <span class="pub-venue"><em>Nature Communications</em>, 2025 &nbsp; <a href="https://doi.org/10.1038/s41467-025-65888-5">paper</a></span>
-                  </li>
-                  <li class="pub-entry">
-                    <a class="pub-title" href="https://doi.org/10.1016/j.stemcr.2025.102717">Connecting cilium, stress response, and proteostasis abnormalities inform variant and therapy assessment in RPGRIP1 retinal organoids</a>
-                    <span class="pub-authors">Loi TH, Cheng A, <b class="me">Kim HJ</b>, … Gonzalez-Cordero A, Jamieson RV</span>
-                    <span class="pub-venue"><em>Stem Cell Reports</em>, 2025 &nbsp; <a href="https://doi.org/10.1016/j.stemcr.2025.102717">paper</a></span>
-                  </li>
-                  <li class="pub-entry">
-                    <a class="pub-title" href="https://doi.org/10.1038/s41592-025-02856-3">Multitask benchmarking of single-cell multimodal omics integration methods</a>
-                    <span class="pub-authors">Liu C, Ding S, <b class="me">Kim HJ</b>, Long S, Xiao D, Ghazanfar S, Yang P</span>
-                    <span class="pub-venue"><em>Nature Methods</em>, 2025<span class="pub-tag">Registered Report</span> &nbsp; <a href="https://doi.org/10.1038/s41592-025-02856-3">paper</a> / <a href="https://github.com/PYangLab/scMultiBench">code</a></span>
-                  </li>
-                  <li class="pub-entry">
-                    <a class="pub-title" href="https://doi.org/10.1016/j.devcel.2025.02.015">Lineage contribution of the mesendoderm progenitors in the gastrulating mouse embryo</a>
-                    <span class="pub-authors">Masamsetti VP, Salehin N, <b class="me">Kim HJ</b>, … Yang P, Osteil P, Tam PPL</span>
-                    <span class="pub-venue"><em>Developmental Cell</em>, 2025 &nbsp; <a href="https://doi.org/10.1016/j.devcel.2025.02.015">paper</a></span>
-                  </li>
-                  <li class="pub-entry">
-                    <a class="pub-title" href="https://doi.org/10.1101/2025.07.09.664003">Refate identifies chemical compounds to target trans-regulatory networks for cellular conversion</a>
-                    <span class="pub-authors">Xiao D, Sahadevan S, Mangala MM, <b class="me">Kim HJ</b>, … Zyner KG, Yang P</span>
-                    <span class="pub-venue"><em>bioRxiv</em>, 2025<span class="pub-tag">preprint</span> &nbsp; <a href="https://doi.org/10.1101/2025.07.09.664003">paper</a> / <a href="https://github.com/PYangLab/Refate">code</a></span>
-                  </li>
-                </ul>
-                <h3 class="pub-year">2024</h3>
-                <ul class="pub-list">
-                  <li class="pub-entry">
-                    <a class="pub-title" href="https://doi.org/10.1038/s41591-024-03030-6">Decoding the hallmarks of allograft dysfunction with a comprehensive pan-organ transcriptomic atlas</a>
-                    <span class="pub-authors">Robertson H, <b class="me">Kim HJ</b>, Li J, Robertson N, Robertson P, Jimenez-Vera E, Ameen F, Tran A, Trinh K, O'Connell PJ, Yang JYH, Rogers NM, Patrick E</span>
-                    <span class="pub-venue"><em>Nature Medicine</em>, 2024 &nbsp; <a href="https://doi.org/10.1038/s41591-024-03030-6">paper</a></span>
-                  </li>
-                  <li class="pub-entry">
-                    <a class="pub-title" href="https://doi.org/10.1186/s13059-023-03145-y">Evaluating spatially variable gene detection methods for spatial transcriptomics data</a>
-                    <span class="pub-authors">Chen C, <b class="me">Kim HJ</b>, Yang P</span>
-                    <span class="pub-venue"><em>Genome Biology</em>, 2024 &nbsp; <a href="https://doi.org/10.1186/s13059-023-03145-y">paper</a> / <a href="https://github.com/PYangLab/SVGbench">code</a></span>
-                  </li>
-                </ul>
-                <h3 class="pub-year">2023</h3>
-                <ul class="pub-list">
-                  <li class="pub-entry">
-                    <a class="pub-title" href="https://doi.org/10.1007/s11357-023-00927-x">Vascular senescence and leak are features of the early breakdown of the blood–brain barrier in Alzheimer’s disease models</a>
-                    <span class="pub-authors">Ting KK, Coleman P, <b class="me">Kim HJ</b>, … Vadas MA, Gamble JR</span>
-                    <span class="pub-venue"><em>GeroScience</em>, 2023 &nbsp; <a href="https://doi.org/10.1007/s11357-023-00927-x">paper</a></span>
-                  </li>
-                  <li class="pub-entry">
-                    <a class="pub-title" href="https://doi.org/10.1038/s41540-023-00312-6">Gene regulatory network reconstruction: harnessing the power of single-cell multi-omic data</a>
-                    <span class="pub-authors">Kim D, Tran A, <b class="me">Kim HJ</b>, Lin Y, Yang JYH, Yang P</span>
-                    <span class="pub-venue"><em>npj Systems Biology and Applications</em>, 2023<span class="pub-tag">review</span> &nbsp; <a href="https://doi.org/10.1038/s41540-023-00312-6">paper</a></span>
-                  </li>
-                  <li class="pub-entry">
-                    <a class="pub-title" href="https://doi.org/10.1016/j.xpro.2023.102203">PAD2: interactive exploration of transcription factor genomic colocalization using ChIP-seq data</a>
-                    <span class="pub-authors">Kim T, <b class="me">Kim HJ</b>, Oldfield AJ, Yang P</span>
-                    <span class="pub-venue"><em>STAR Protocols</em>, 2023 &nbsp; <a href="https://doi.org/10.1016/j.xpro.2023.102203">paper</a></span>
-                  </li>
-                  <li class="pub-entry">
-                    <a class="pub-title" href="https://doi.org/10.12688/f1000research.130623.2">Thinking process templates for constructing data stories with SCDNEY</a>
-                    <span class="pub-authors">Cao Y, Tran A, <b class="me">Kim H</b>, Robertson N, Lin Y, Torkel M, Yang P, Patrick E, Ghazanfar S, Yang J</span>
-                    <span class="pub-venue"><em>F1000Research</em>, 2023 &nbsp; <a href="https://doi.org/10.12688/f1000research.130623.2">paper</a></span>
-                  </li>
-                  <li class="pub-entry">
-                    <a class="pub-title" href="https://doi.org/10.1016/j.stemcr.2022.12.002">Comprehensive characterization of fetal and mature retinal cell identity to assess the fidelity of retinal organoids</a>
-                    <span class="pub-authors"><b class="me">Kim HJ</b>, O'Hara-Wright M, Kim D, Loi TH, Lim BY, Jamieson RV, Gonzalez-Cordero A, Yang P</span>
-                    <span class="pub-venue"><em>Stem Cell Reports</em>, 2023 &nbsp; <a href="https://doi.org/10.1016/j.stemcr.2022.12.002">paper</a></span>
-                  </li>
-                </ul>
-                <h3 class="pub-year">2022</h3>
-                <ul class="pub-list">
-                  <li class="pub-entry">
-                    <a class="pub-title" href="https://doi.org/10.1016/j.isci.2022.105049">Integrative analysis reveals histone demethylase LSD1 promotes RNA polymerase II pausing</a>
-                    <span class="pub-authors"><b class="me">Kim HJ</b>, Li P, Kim T, Oldfield AJ, Zheng X, Yang P</span>
-                    <span class="pub-venue"><em>iScience</em>, 2022 &nbsp; <a href="https://doi.org/10.1016/j.isci.2022.105049">paper</a></span>
-                  </li>
-                  <li class="pub-entry">
-                    <a class="pub-title" href="https://doi.org/10.1016/j.isci.2022.104489">Time-resolved phosphoproteome and proteome analysis reveals kinase signaling on master transcription factors during myogenesis</a>
-                    <span class="pub-authors">Xiao D, Caldow M, <b class="me">Kim HJ</b>, Blazev R, Koopman R, Manandi D, Parker BL, Yang P</span>
-                    <span class="pub-venue"><em>iScience</em>, 2022 &nbsp; <a href="https://doi.org/10.1016/j.isci.2022.104489">paper</a></span>
-                  </li>
-                  <li class="pub-entry">
-                    <a class="pub-title" href="https://doi.org/10.1016/j.stemcr.2022.04.003">Differentiation of brain and retinal organoids from confluent cultures of pluripotent stem cells connected by nerve-like axonal projections of optic origin</a>
-                    <span class="pub-authors">Fernando M, Lee S, Wark JR, Xiao D, Lim BY, O'Hara-Wright M, <b class="me">Kim HJ</b>, … Graham ME, Gonzalez-Cordero A</span>
-                    <span class="pub-venue"><em>Stem Cell Reports</em>, 2022 &nbsp; <a href="https://doi.org/10.1016/j.stemcr.2022.04.003">paper</a></span>
-                  </li>
-                  <li class="pub-entry">
-                    <a class="pub-title" href="https://doi.org/10.1093/bioinformatics/btac015">Functional analysis of the stable phosphoproteome reveals cancer vulnerabilities</a>
-                    <span class="pub-authors">Xiao D, <b class="me">Kim HJ</b>, Pang I, Yang P</span>
-                    <span class="pub-venue"><em>Bioinformatics</em>, 2022 &nbsp; <a href="https://doi.org/10.1093/bioinformatics/btac015">paper</a></span>
-                  </li>
-                </ul>
-                <h3 class="pub-year">2021</h3>
-                <ul class="pub-list">
-                  <li class="pub-entry">
-                    <a class="pub-title" href="https://doi.org/10.1038/s43588-021-00172-2">Uncovering cell identity through differential stability with Cepo</a>
-                    <span class="pub-authors"><b class="me">Kim HJ</b>, Wang K, Chen C, Lin Y, Tam PPL, Lin DM, Yang JYH, Yang P</span>
-                    <span class="pub-venue"><em>Nature Computational Science</em>, 2021 &nbsp; <a href="https://doi.org/10.1038/s43588-021-00172-2">paper</a> / <a href="https://github.com/PYangLab/Cepo">code</a> / <a href="https://bioconductor.org/packages/Cepo">Bioconductor</a></span>
-                  </li>
-                  <li class="pub-entry">
-                    <a class="pub-title" href="https://doi.org/10.3389/fimmu.2021.733231">Transcriptomic analysis identifies a tolerogenic dendritic cell signature</a>
-                    <span class="pub-authors">Robertson H, Li J, <b class="me">Kim HJ</b>, Rhodes JW, Harman AN, Patrick E, Rogers NM</span>
-                    <span class="pub-venue"><em>Frontiers in Immunology</em>, 2021 &nbsp; <a href="https://doi.org/10.3389/fimmu.2021.733231">paper</a></span>
-                  </li>
-                  <li class="pub-entry">
-                    <a class="pub-title" href="https://doi.org/10.1016/j.xpro.2021.100585">Protocol for the processing and downstream analysis of phosphoproteomic data with PhosR</a>
-                    <span class="pub-authors"><b class="me">Kim HJ</b>, Kim T, Xiao D, Yang P</span>
-                    <span class="pub-venue"><em>STAR Protocols</em>, 2021 &nbsp; <a href="https://doi.org/10.1016/j.xpro.2021.100585">paper</a></span>
-                  </li>
-                  <li class="pub-entry">
-                    <a class="pub-title" href="https://doi.org/10.1186/s13619-021-00083-7">Defining cell identity beyond the premise of differential gene expression</a>
-                    <span class="pub-authors"><b class="me">Kim HJ</b>, Tam PPL, Yang P</span>
-                    <span class="pub-venue"><em>Cell Regeneration</em>, 2021 &nbsp; <a href="https://doi.org/10.1186/s13619-021-00083-7">paper</a></span>
-                  </li>
-                  <li class="pub-entry">
-                    <a class="pub-title" href="https://doi.org/10.1016/j.celrep.2021.108771">PhosR enables processing and functional analysis of phosphoproteomic data</a>
-                    <span class="pub-authors"><b class="me">Kim HJ</b>*, Kim T*, Hoffman NJ, Xiao D, James DE, Humphrey SJ, Yang P</span>
-                    <span class="pub-venue"><em>Cell Reports</em>, 2021 &nbsp; <a href="https://doi.org/10.1016/j.celrep.2021.108771">paper</a> / <a href="https://github.com/PYangLab/PhosR">code</a> / <a href="https://bioconductor.org/packages/PhosR">Bioconductor</a></span>
-                  </li>
-                  <li class="pub-entry">
-                    <a class="pub-title" href="https://doi.org/10.1016/j.isci.2021.102118">Signaling heterogeneity is defined by pathway architecture and intercellular variability in protein expression</a>
-                    <span class="pub-authors">Norris D, Yang P, Shin SY, Kearney AL, <b class="me">Kim HJ</b>, Geddes T, Senior AM, Fazakerley DJ, Nguyen LK, James DE, Burchfield JG</span>
-                    <span class="pub-venue"><em>iScience</em>, 2021 &nbsp; <a href="https://doi.org/10.1016/j.isci.2021.102118">paper</a></span>
-                  </li>
-                </ul>
-                <h3 class="pub-year">2020</h3>
-                <ul class="pub-list">
-                  <li class="pub-entry">
-                    <a class="pub-title" href="https://doi.org/10.1093/bioinformatics/btaa282">CiteFuse enables multi-modal analysis of CITE-seq data</a>
-                    <span class="pub-authors"><b class="me">Kim HJ</b>*, Lin Y*, Geddes TA, Yang JYH, Yang P</span>
-                    <span class="pub-venue"><em>Bioinformatics</em>, 2020 &nbsp; <a href="https://doi.org/10.1093/bioinformatics/btaa282">paper</a> / <a href="https://github.com/SydneyBioX/CiteFuse">code</a> / <a href="https://bioconductor.org/packages/CiteFuse">Bioconductor</a></span>
-                  </li>
-                  <li class="pub-entry">
-                    <a class="pub-title" href="https://doi.org/10.15252/msb.20199389">scClassify: sample size estimation and multiscale classification of cells using single and multiple reference</a>
-                    <span class="pub-authors">Lin Y, Cao Y, <b class="me">Kim HJ</b>, Salim A, Speed TP, Lin DM, Yang P, Yang JYH</span>
-                    <span class="pub-venue"><em>Molecular Systems Biology</em>, 2020 &nbsp; <a href="https://doi.org/10.15252/msb.20199389">paper</a></span>
-                  </li>
-                  <li class="pub-entry">
-                    <a class="pub-title" href="https://doi.org/10.1093/nar/gkz1179">Transcriptional network dynamics during the progression of pluripotency revealed by integrative statistical learning</a>
-                    <span class="pub-authors"><b class="me">Kim HJ</b>, Osteil P, Humphrey SJ, Cinghu S, Oldfield AJ, Patrick E, Wilkie EE, Peng G, Suo S, Jothi R, Tam PPL, Yang P</span>
-                    <span class="pub-venue"><em>Nucleic Acids Research</em>, 2020 &nbsp; <a href="https://doi.org/10.1093/nar/gkz1179">paper</a></span>
-                  </li>
-                </ul>
-                <h3 class="pub-year">2019</h3>
-                <ul class="pub-list">
-                  <li class="pub-entry">
-                    <a class="pub-title" href="https://doi.org/10.1186/s12864-019-6305-x">scReClassify: post hoc cell type classification of single-cell RNA-seq data</a>
-                    <span class="pub-authors">Kim T, Lo K, Geddes TA, <b class="me">Kim HJ</b>, Yang JYH, Yang P</span>
-                    <span class="pub-venue"><em>BMC Genomics</em>, 2019 &nbsp; <a href="https://doi.org/10.1186/s12864-019-6305-x">paper</a></span>
-                  </li>
-                </ul>
-                <h3 class="pub-year">Earlier work (MSc, Seoul National University)</h3>
-                <ul class="pub-list">
-                  <li class="pub-entry">
-                    <a class="pub-title" href="https://doi.org/10.1016/j.bbamcr.2018.08.018">Profiling of signal sequence characteristics and requirement of different translocation components</a>
-                    <span class="pub-authors">Yim C, Jung SJ, <b class="me">Kim JEH</b>, Jung Y, Jeong SD, Kim H</span>
-                    <span class="pub-venue"><em>Biochimica et Biophysica Acta – Molecular Cell Research</em>, 2018 &nbsp; <a href="https://doi.org/10.1016/j.bbamcr.2018.08.018">paper</a></span>
-                  </li>
-                  <li class="pub-entry">
-                    <a class="pub-title" href="https://doi.org/10.1242/jcs.153650">The Sec62–Sec63 translocon facilitates translocation of the C-terminus of membrane proteins</a>
-                    <span class="pub-authors">Jung SJ, <b class="me">Kim JEH</b>, Reithinger JH, Kim H</span>
-                    <span class="pub-venue"><em>Journal of Cell Science</em>, 2014 &nbsp; <a href="https://doi.org/10.1242/jcs.153650">paper</a></span>
-                  </li>
-                  <li class="pub-entry">
-                    <a class="pub-title" href="https://doi.org/10.1074/jbc.M113.473009">Sec62 protein mediates membrane insertion and orientation of moderately hydrophobic signal anchor proteins in the endoplasmic reticulum (ER)</a>
-                    <span class="pub-authors">Reithinger JH, <b class="me">Kim JEH</b>, Kim H</span>
-                    <span class="pub-venue"><em>Journal of Biological Chemistry</em>, 2013 &nbsp; <a href="https://doi.org/10.1074/jbc.M113.473009">paper</a></span>
-                  </li>
-                </ul>
-              </div>
-            </div>
-            <p class="site-footer">Compiled from PubMed, December 2026. Website template from <a href="https://jonbarron.info/">Jon Barron</a>, by way of <a href="https://alejandro-lozano-dev.github.io/alejandro/">Alejandro Lozano</a>’s version.</p>
-          </td>
-        </tr>
-      </tbody>
-    </table>
-    <script>
-      (function () {
-        var btn = document.getElementById('theme-toggle');
-        if (!btn) return;
-        function sync() {
-          var night = document.documentElement.classList.contains('night');
-          btn.setAttribute('aria-pressed', night ? 'true' : 'false');
-          btn.setAttribute('aria-label', night ? 'Switch to day mode' : 'Switch to night mode');
-          btn.setAttribute('title', night ? 'Day mode' : 'Night mode');
-        }
-        btn.addEventListener('click', function () {
-          window.__setTheme(!document.documentElement.classList.contains('night'));
-          sync();
-        });
-        document.addEventListener('themechange', sync);
-        sync();
-      })();
-    </script>
+    <header id="site-header" class="site-header"></header>
+    <script src="js/site.js"></script>
+
+    <main class="container">
+      <section class="card">
+        <h2>Publications</h2>
+        <p class="section-lead">32 papers, newest first. * marks co-first authorship and “…” stands for authors left out to keep long lists short; every title links to the paper. For citations and anything newer, see <a href="https://scholar.google.com/citations?user=dVDoGfgAAAAJ&hl=en">Google Scholar</a>.</p>
+        <h3 class="pub-year">2026</h3>
+        <ul class="pub-list">
+          <li class="pub-entry">
+            <a class="pub-title" href="https://doi.org/10.1016/j.cels.2026.101738">Systematic transcriptomic evaluation of blastoid models of early human development</a>
+            <span class="pub-authors">Long S, <b class="me">Kim HJ</b>, Salehin N, Huang H, Zhang X, Jothi R, Yang P</span>
+            <span class="pub-venue"><em>Cell Systems</em>, 2026 &nbsp; <a href="https://doi.org/10.1016/j.cels.2026.101738">paper</a></span>
+          </li>
+          <li class="pub-entry">
+            <a class="pub-title" href="https://doi.org/10.1038/s12276-026-01814-z">Oxygen-dependent subcellular redistribution of PHD3 links the hypoxic microenvironment to mitochondrial metabolic reprogramming in ccRCC</a>
+            <span class="pub-authors">Sim J, Lim S, Lee C, <b class="me">Kim HJ</b>, … Lee H, Yoon H</span>
+            <span class="pub-venue"><em>Experimental &amp; Molecular Medicine</em>, 2026 &nbsp; <a href="https://doi.org/10.1038/s12276-026-01814-z">paper</a></span>
+          </li>
+        </ul>
+        <h3 class="pub-year">2025</h3>
+        <ul class="pub-list">
+          <li class="pub-entry">
+            <a class="pub-title" href="https://doi.org/10.1038/s41467-025-68106-4">Phosphoproteomics of aged insulin-resistant bone identifies P70S6K phosphorylation of AFF4 as a gene-specific transcriptional regulator</a>
+            <span class="pub-authors">Dutt M, Liao L, <b class="me">Kim HJ</b>, … Sims NA, Parker BL</span>
+            <span class="pub-venue"><em>Nature Communications</em>, 2025 &nbsp; <a href="https://doi.org/10.1038/s41467-025-68106-4">paper</a></span>
+          </li>
+          <li class="pub-entry">
+            <a class="pub-title" href="https://doi.org/10.1038/s41467-025-65888-5">Histone methyltransferase PRDM9 promotes survival of drug-tolerant persister cells in glioblastoma</a>
+            <span class="pub-authors">Joun GL, Kempe EG, Chen B, … <b class="me">Kim H</b>, Yang P, … Don AS, Munoz L</span>
+            <span class="pub-venue"><em>Nature Communications</em>, 2025 &nbsp; <a href="https://doi.org/10.1038/s41467-025-65888-5">paper</a></span>
+          </li>
+          <li class="pub-entry">
+            <a class="pub-title" href="https://doi.org/10.1016/j.stemcr.2025.102717">Connecting cilium, stress response, and proteostasis abnormalities inform variant and therapy assessment in RPGRIP1 retinal organoids</a>
+            <span class="pub-authors">Loi TH, Cheng A, <b class="me">Kim HJ</b>, … Gonzalez-Cordero A, Jamieson RV</span>
+            <span class="pub-venue"><em>Stem Cell Reports</em>, 2025 &nbsp; <a href="https://doi.org/10.1016/j.stemcr.2025.102717">paper</a></span>
+          </li>
+          <li class="pub-entry">
+            <a class="pub-title" href="https://doi.org/10.1038/s41592-025-02856-3">Multitask benchmarking of single-cell multimodal omics integration methods</a>
+            <span class="pub-authors">Liu C, Ding S, <b class="me">Kim HJ</b>, Long S, Xiao D, Ghazanfar S, Yang P</span>
+            <span class="pub-venue"><em>Nature Methods</em>, 2025<span class="pub-tag">Registered Report</span> &nbsp; <a href="https://doi.org/10.1038/s41592-025-02856-3">paper</a> / <a href="https://github.com/PYangLab/scMultiBench">code</a></span>
+          </li>
+          <li class="pub-entry">
+            <a class="pub-title" href="https://doi.org/10.1016/j.devcel.2025.02.015">Lineage contribution of the mesendoderm progenitors in the gastrulating mouse embryo</a>
+            <span class="pub-authors">Masamsetti VP, Salehin N, <b class="me">Kim HJ</b>, … Yang P, Osteil P, Tam PPL</span>
+            <span class="pub-venue"><em>Developmental Cell</em>, 2025 &nbsp; <a href="https://doi.org/10.1016/j.devcel.2025.02.015">paper</a></span>
+          </li>
+          <li class="pub-entry">
+            <a class="pub-title" href="https://doi.org/10.1101/2025.07.09.664003">Refate identifies chemical compounds to target trans-regulatory networks for cellular conversion</a>
+            <span class="pub-authors">Xiao D, Sahadevan S, Mangala MM, <b class="me">Kim HJ</b>, … Zyner KG, Yang P</span>
+            <span class="pub-venue"><em>bioRxiv</em>, 2025<span class="pub-tag">preprint</span> &nbsp; <a href="https://doi.org/10.1101/2025.07.09.664003">paper</a> / <a href="https://github.com/PYangLab/Refate">code</a></span>
+          </li>
+        </ul>
+        <h3 class="pub-year">2024</h3>
+        <ul class="pub-list">
+          <li class="pub-entry">
+            <a class="pub-title" href="https://doi.org/10.1038/s41591-024-03030-6">Decoding the hallmarks of allograft dysfunction with a comprehensive pan-organ transcriptomic atlas</a>
+            <span class="pub-authors">Robertson H, <b class="me">Kim HJ</b>, Li J, Robertson N, Robertson P, Jimenez-Vera E, Ameen F, Tran A, Trinh K, O'Connell PJ, Yang JYH, Rogers NM, Patrick E</span>
+            <span class="pub-venue"><em>Nature Medicine</em>, 2024 &nbsp; <a href="https://doi.org/10.1038/s41591-024-03030-6">paper</a></span>
+          </li>
+          <li class="pub-entry">
+            <a class="pub-title" href="https://doi.org/10.1186/s13059-023-03145-y">Evaluating spatially variable gene detection methods for spatial transcriptomics data</a>
+            <span class="pub-authors">Chen C, <b class="me">Kim HJ</b>, Yang P</span>
+            <span class="pub-venue"><em>Genome Biology</em>, 2024 &nbsp; <a href="https://doi.org/10.1186/s13059-023-03145-y">paper</a> / <a href="https://github.com/PYangLab/SVGbench">code</a></span>
+          </li>
+        </ul>
+        <h3 class="pub-year">2023</h3>
+        <ul class="pub-list">
+          <li class="pub-entry">
+            <a class="pub-title" href="https://doi.org/10.1007/s11357-023-00927-x">Vascular senescence and leak are features of the early breakdown of the blood–brain barrier in Alzheimer’s disease models</a>
+            <span class="pub-authors">Ting KK, Coleman P, <b class="me">Kim HJ</b>, … Vadas MA, Gamble JR</span>
+            <span class="pub-venue"><em>GeroScience</em>, 2023 &nbsp; <a href="https://doi.org/10.1007/s11357-023-00927-x">paper</a></span>
+          </li>
+          <li class="pub-entry">
+            <a class="pub-title" href="https://doi.org/10.1038/s41540-023-00312-6">Gene regulatory network reconstruction: harnessing the power of single-cell multi-omic data</a>
+            <span class="pub-authors">Kim D, Tran A, <b class="me">Kim HJ</b>, Lin Y, Yang JYH, Yang P</span>
+            <span class="pub-venue"><em>npj Systems Biology and Applications</em>, 2023<span class="pub-tag">review</span> &nbsp; <a href="https://doi.org/10.1038/s41540-023-00312-6">paper</a></span>
+          </li>
+          <li class="pub-entry">
+            <a class="pub-title" href="https://doi.org/10.1016/j.xpro.2023.102203">PAD2: interactive exploration of transcription factor genomic colocalization using ChIP-seq data</a>
+            <span class="pub-authors">Kim T, <b class="me">Kim HJ</b>, Oldfield AJ, Yang P</span>
+            <span class="pub-venue"><em>STAR Protocols</em>, 2023 &nbsp; <a href="https://doi.org/10.1016/j.xpro.2023.102203">paper</a></span>
+          </li>
+          <li class="pub-entry">
+            <a class="pub-title" href="https://doi.org/10.12688/f1000research.130623.2">Thinking process templates for constructing data stories with SCDNEY</a>
+            <span class="pub-authors">Cao Y, Tran A, <b class="me">Kim H</b>, Robertson N, Lin Y, Torkel M, Yang P, Patrick E, Ghazanfar S, Yang J</span>
+            <span class="pub-venue"><em>F1000Research</em>, 2023 &nbsp; <a href="https://doi.org/10.12688/f1000research.130623.2">paper</a></span>
+          </li>
+          <li class="pub-entry">
+            <a class="pub-title" href="https://doi.org/10.1016/j.stemcr.2022.12.002">Comprehensive characterization of fetal and mature retinal cell identity to assess the fidelity of retinal organoids</a>
+            <span class="pub-authors"><b class="me">Kim HJ</b>, O'Hara-Wright M, Kim D, Loi TH, Lim BY, Jamieson RV, Gonzalez-Cordero A, Yang P</span>
+            <span class="pub-venue"><em>Stem Cell Reports</em>, 2023 &nbsp; <a href="https://doi.org/10.1016/j.stemcr.2022.12.002">paper</a></span>
+          </li>
+        </ul>
+        <h3 class="pub-year">2022</h3>
+        <ul class="pub-list">
+          <li class="pub-entry">
+            <a class="pub-title" href="https://doi.org/10.1016/j.isci.2022.105049">Integrative analysis reveals histone demethylase LSD1 promotes RNA polymerase II pausing</a>
+            <span class="pub-authors"><b class="me">Kim HJ</b>, Li P, Kim T, Oldfield AJ, Zheng X, Yang P</span>
+            <span class="pub-venue"><em>iScience</em>, 2022 &nbsp; <a href="https://doi.org/10.1016/j.isci.2022.105049">paper</a></span>
+          </li>
+          <li class="pub-entry">
+            <a class="pub-title" href="https://doi.org/10.1016/j.isci.2022.104489">Time-resolved phosphoproteome and proteome analysis reveals kinase signaling on master transcription factors during myogenesis</a>
+            <span class="pub-authors">Xiao D, Caldow M, <b class="me">Kim HJ</b>, Blazev R, Koopman R, Manandi D, Parker BL, Yang P</span>
+            <span class="pub-venue"><em>iScience</em>, 2022 &nbsp; <a href="https://doi.org/10.1016/j.isci.2022.104489">paper</a></span>
+          </li>
+          <li class="pub-entry">
+            <a class="pub-title" href="https://doi.org/10.1016/j.stemcr.2022.04.003">Differentiation of brain and retinal organoids from confluent cultures of pluripotent stem cells connected by nerve-like axonal projections of optic origin</a>
+            <span class="pub-authors">Fernando M, Lee S, Wark JR, Xiao D, Lim BY, O'Hara-Wright M, <b class="me">Kim HJ</b>, … Graham ME, Gonzalez-Cordero A</span>
+            <span class="pub-venue"><em>Stem Cell Reports</em>, 2022 &nbsp; <a href="https://doi.org/10.1016/j.stemcr.2022.04.003">paper</a></span>
+          </li>
+          <li class="pub-entry">
+            <a class="pub-title" href="https://doi.org/10.1093/bioinformatics/btac015">Functional analysis of the stable phosphoproteome reveals cancer vulnerabilities</a>
+            <span class="pub-authors">Xiao D, <b class="me">Kim HJ</b>, Pang I, Yang P</span>
+            <span class="pub-venue"><em>Bioinformatics</em>, 2022 &nbsp; <a href="https://doi.org/10.1093/bioinformatics/btac015">paper</a></span>
+          </li>
+        </ul>
+        <h3 class="pub-year">2021</h3>
+        <ul class="pub-list">
+          <li class="pub-entry">
+            <a class="pub-title" href="https://doi.org/10.1038/s43588-021-00172-2">Uncovering cell identity through differential stability with Cepo</a>
+            <span class="pub-authors"><b class="me">Kim HJ</b>, Wang K, Chen C, Lin Y, Tam PPL, Lin DM, Yang JYH, Yang P</span>
+            <span class="pub-venue"><em>Nature Computational Science</em>, 2021 &nbsp; <a href="https://doi.org/10.1038/s43588-021-00172-2">paper</a> / <a href="https://github.com/PYangLab/Cepo">code</a> / <a href="https://bioconductor.org/packages/Cepo">Bioconductor</a></span>
+          </li>
+          <li class="pub-entry">
+            <a class="pub-title" href="https://doi.org/10.3389/fimmu.2021.733231">Transcriptomic analysis identifies a tolerogenic dendritic cell signature</a>
+            <span class="pub-authors">Robertson H, Li J, <b class="me">Kim HJ</b>, Rhodes JW, Harman AN, Patrick E, Rogers NM</span>
+            <span class="pub-venue"><em>Frontiers in Immunology</em>, 2021 &nbsp; <a href="https://doi.org/10.3389/fimmu.2021.733231">paper</a></span>
+          </li>
+          <li class="pub-entry">
+            <a class="pub-title" href="https://doi.org/10.1016/j.xpro.2021.100585">Protocol for the processing and downstream analysis of phosphoproteomic data with PhosR</a>
+            <span class="pub-authors"><b class="me">Kim HJ</b>, Kim T, Xiao D, Yang P</span>
+            <span class="pub-venue"><em>STAR Protocols</em>, 2021 &nbsp; <a href="https://doi.org/10.1016/j.xpro.2021.100585">paper</a></span>
+          </li>
+          <li class="pub-entry">
+            <a class="pub-title" href="https://doi.org/10.1186/s13619-021-00083-7">Defining cell identity beyond the premise of differential gene expression</a>
+            <span class="pub-authors"><b class="me">Kim HJ</b>, Tam PPL, Yang P</span>
+            <span class="pub-venue"><em>Cell Regeneration</em>, 2021 &nbsp; <a href="https://doi.org/10.1186/s13619-021-00083-7">paper</a></span>
+          </li>
+          <li class="pub-entry">
+            <a class="pub-title" href="https://doi.org/10.1016/j.celrep.2021.108771">PhosR enables processing and functional analysis of phosphoproteomic data</a>
+            <span class="pub-authors"><b class="me">Kim HJ</b>*, Kim T*, Hoffman NJ, Xiao D, James DE, Humphrey SJ, Yang P</span>
+            <span class="pub-venue"><em>Cell Reports</em>, 2021 &nbsp; <a href="https://doi.org/10.1016/j.celrep.2021.108771">paper</a> / <a href="https://github.com/PYangLab/PhosR">code</a> / <a href="https://bioconductor.org/packages/PhosR">Bioconductor</a></span>
+          </li>
+          <li class="pub-entry">
+            <a class="pub-title" href="https://doi.org/10.1016/j.isci.2021.102118">Signaling heterogeneity is defined by pathway architecture and intercellular variability in protein expression</a>
+            <span class="pub-authors">Norris D, Yang P, Shin SY, Kearney AL, <b class="me">Kim HJ</b>, Geddes T, Senior AM, Fazakerley DJ, Nguyen LK, James DE, Burchfield JG</span>
+            <span class="pub-venue"><em>iScience</em>, 2021 &nbsp; <a href="https://doi.org/10.1016/j.isci.2021.102118">paper</a></span>
+          </li>
+        </ul>
+        <h3 class="pub-year">2020</h3>
+        <ul class="pub-list">
+          <li class="pub-entry">
+            <a class="pub-title" href="https://doi.org/10.1093/bioinformatics/btaa282">CiteFuse enables multi-modal analysis of CITE-seq data</a>
+            <span class="pub-authors"><b class="me">Kim HJ</b>*, Lin Y*, Geddes TA, Yang JYH, Yang P</span>
+            <span class="pub-venue"><em>Bioinformatics</em>, 2020 &nbsp; <a href="https://doi.org/10.1093/bioinformatics/btaa282">paper</a> / <a href="https://github.com/SydneyBioX/CiteFuse">code</a> / <a href="https://bioconductor.org/packages/CiteFuse">Bioconductor</a></span>
+          </li>
+          <li class="pub-entry">
+            <a class="pub-title" href="https://doi.org/10.15252/msb.20199389">scClassify: sample size estimation and multiscale classification of cells using single and multiple reference</a>
+            <span class="pub-authors">Lin Y, Cao Y, <b class="me">Kim HJ</b>, Salim A, Speed TP, Lin DM, Yang P, Yang JYH</span>
+            <span class="pub-venue"><em>Molecular Systems Biology</em>, 2020 &nbsp; <a href="https://doi.org/10.15252/msb.20199389">paper</a></span>
+          </li>
+          <li class="pub-entry">
+            <a class="pub-title" href="https://doi.org/10.1093/nar/gkz1179">Transcriptional network dynamics during the progression of pluripotency revealed by integrative statistical learning</a>
+            <span class="pub-authors"><b class="me">Kim HJ</b>, Osteil P, Humphrey SJ, Cinghu S, Oldfield AJ, Patrick E, Wilkie EE, Peng G, Suo S, Jothi R, Tam PPL, Yang P</span>
+            <span class="pub-venue"><em>Nucleic Acids Research</em>, 2020 &nbsp; <a href="https://doi.org/10.1093/nar/gkz1179">paper</a></span>
+          </li>
+        </ul>
+        <h3 class="pub-year">2019</h3>
+        <ul class="pub-list">
+          <li class="pub-entry">
+            <a class="pub-title" href="https://doi.org/10.1186/s12864-019-6305-x">scReClassify: post hoc cell type classification of single-cell RNA-seq data</a>
+            <span class="pub-authors">Kim T, Lo K, Geddes TA, <b class="me">Kim HJ</b>, Yang JYH, Yang P</span>
+            <span class="pub-venue"><em>BMC Genomics</em>, 2019 &nbsp; <a href="https://doi.org/10.1186/s12864-019-6305-x">paper</a></span>
+          </li>
+        </ul>
+        <h3 class="pub-year">Earlier work (MSc, Seoul National University)</h3>
+        <ul class="pub-list">
+          <li class="pub-entry">
+            <a class="pub-title" href="https://doi.org/10.1016/j.bbamcr.2018.08.018">Profiling of signal sequence characteristics and requirement of different translocation components</a>
+            <span class="pub-authors">Yim C, Jung SJ, <b class="me">Kim JEH</b>, Jung Y, Jeong SD, Kim H</span>
+            <span class="pub-venue"><em>Biochimica et Biophysica Acta – Molecular Cell Research</em>, 2018 &nbsp; <a href="https://doi.org/10.1016/j.bbamcr.2018.08.018">paper</a></span>
+          </li>
+          <li class="pub-entry">
+            <a class="pub-title" href="https://doi.org/10.1242/jcs.153650">The Sec62–Sec63 translocon facilitates translocation of the C-terminus of membrane proteins</a>
+            <span class="pub-authors">Jung SJ, <b class="me">Kim JEH</b>, Reithinger JH, Kim H</span>
+            <span class="pub-venue"><em>Journal of Cell Science</em>, 2014 &nbsp; <a href="https://doi.org/10.1242/jcs.153650">paper</a></span>
+          </li>
+          <li class="pub-entry">
+            <a class="pub-title" href="https://doi.org/10.1074/jbc.M113.473009">Sec62 protein mediates membrane insertion and orientation of moderately hydrophobic signal anchor proteins in the endoplasmic reticulum (ER)</a>
+            <span class="pub-authors">Reithinger JH, <b class="me">Kim JEH</b>, Kim H</span>
+            <span class="pub-venue"><em>Journal of Biological Chemistry</em>, 2013 &nbsp; <a href="https://doi.org/10.1074/jbc.M113.473009">paper</a></span>
+          </li>
+        </ul>
+      </section>
+    </main>
+
+    <footer id="site-footer" class="site-footer" data-note="Compiled from PubMed, December 2026."></footer>
+    <script src="js/background.js" defer></script>
   </body>
 </html>

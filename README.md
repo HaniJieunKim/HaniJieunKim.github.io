@@ -53,7 +53,8 @@ then open <http://localhost:8000>. The site deploys from `main` / root via GitHu
 
 ## Credits
 
-Template by [Jon Barron](https://github.com/jonbarron/jonbarron_website).
+Designed and built with [Claude Code](https://claude.com/claude-code) (Claude Opus 5.5).
+Anyone is welcome to use this site as a template: fork the repository and swap in your own content.
 Package stickers belong to the CiteFuse, PhosR and Cepo projects; the Nature Methods thumbnail is
 from the scMultiBench repository.
 

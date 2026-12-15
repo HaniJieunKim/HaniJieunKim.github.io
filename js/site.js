@@ -15,6 +15,8 @@ var FOOTER = 'Website template from <a href="https://jonbarron.info/">Jon Barron
 
 (function () {
   // This script is included right after <header id="site-header">, so the nav is drawn before the rest of the page.
+  // Replace this file to update the CV linked from the header on every page.
+  var CV = 'files/Kim_Hani_Jieun_CV.pdf';
   var header = document.getElementById('site-header');
   if (header) {
     var here = window.location.pathname.split('/').pop() || 'index.html';
@@ -30,6 +32,9 @@ var FOOTER = 'Website template from <a href="https://jonbarron.info/">Jon Barron
     header.innerHTML =
       '<a class="site-title" href="index.html">Hani Jieun Kim</a>' +
       '<nav class="site-nav" aria-label="Site">' + links + '</nav>' +
+      '<a class="cv-button" href="' + CV + '" download="Kim_Hani_Jieun_CV.pdf">' +
+        '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' +
+          '<path d="M12 4v11M7 10.5l5 5 5-5M5 19.5h14"></path></svg><span class="cv-long">Download&nbsp;</span>CV</a>' +
       '<button type="button" id="theme-toggle" class="theme-toggle" aria-pressed="false" aria-label="Switch to night mode" title="Night mode">' +
         '<svg class="theme-toggle-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' +
           '<path d="M21 14.3A8.5 8.5 0 0 1 9.7 3 7 7 0 1 0 21 14.3z"></path></svg>' +

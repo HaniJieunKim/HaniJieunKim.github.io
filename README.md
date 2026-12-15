@@ -56,3 +56,11 @@ then open <http://localhost:8000>. The site deploys from `main` / root via GitHu
 Template by [Jon Barron](https://github.com/jonbarron/jonbarron_website).
 Package stickers belong to the CiteFuse, PhosR and Cepo projects; the Nature Methods thumbnail is
 from the scMultiBench repository.
+
+## Updating the CV
+
+The "Download CV" button in the header links to `files/Kim_Hani_Jieun_CV.pdf`. Replace that file with a new PDF of the same name to update it on every page.
+
+## Light and night mode
+
+Pages open in light mode. Night mode is used only after a visitor clicks the moon button (remembered in their browser), or with `?theme=night` in the URL.

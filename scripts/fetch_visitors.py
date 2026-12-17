@@ -10,6 +10,8 @@ import datetime as dt
 import json
 import os
 import pathlib
+import sys
+import urllib.error
 import urllib.request
 
 SITE = 'https://hanikim127.goatcounter.com'
@@ -23,8 +25,17 @@ def get(path, **params):
         f'{SITE}/api/v0/{path}?{query}',
         headers={'Authorization': 'Bearer ' + os.environ['GOATCOUNTER_TOKEN'],
                  'Content-Type': 'application/json'})
-    with urllib.request.urlopen(req, timeout=30) as r:
-        return json.load(r)
+    try:
+        with urllib.request.urlopen(req, timeout=30) as r:
+            return json.load(r)
+    except urllib.error.HTTPError as e:
+        body = e.read().decode('utf-8', 'replace')[:300]
+        # GoatCounter answers 404 while a site has no visits recorded yet; a bad key gives 401 or 403.
+        if e.code == 404:
+            print(f'{path}: no data yet (404) {body}', file=sys.stderr)
+            return {'stats': [], 'more': False}
+        print(f'{path}: HTTP {e.code} {body}', file=sys.stderr)
+        raise
 
 
 def main():

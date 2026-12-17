@@ -1,6 +1,12 @@
 {
   "since": "2026-12-17",
   "updated": "2026-12-17",
-  "total": 0,
-  "countries": []
+  "total": 13,
+  "countries": [
+    {
+      "code": "AU",
+      "name": "Australia",
+      "count": 13
+    }
+  ]
 }
